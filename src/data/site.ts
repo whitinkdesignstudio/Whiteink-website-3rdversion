@@ -234,19 +234,19 @@ export const FOUNDERS: Person[] = [
 ];
 
 export const TEAM: Person[] = [
-  ['Abhishek', 'Website developer', 'team_abhishek.webp', 'dev'],
-  ['Dev', 'Website developer', 'team_dev.webp', 'dev'],
-  ['Dhruvik', 'Website developer', 'team_dhruvik.webp', 'dev'],
-  ['Sapna', 'Figma designer', '', 'figma'],
-  ['Rakesh', 'Graphic designer', 'team_rakesh.webp', 'graphic'],
-  ['Kashish Jain', 'Graphic designer', 'team_kashish_jain.webp', 'graphic'],
-  ['Kashish Patel', 'Graphic designer', 'team_kashish_patel.webp', 'graphic'],
-  ['Akhil', 'Video editor', 'team_akhil.webp', 'video'],
+  ['Abhishek', 'Website developer', 'team_abhishek.jpeg', 'dev'],
+  ['Dev', 'Website developer', 'team_dev.png', 'dev'],
+  ['Dhruvik', 'Website developer', 'team_dhruvik.jpeg', 'dev'],
+  ['Sapna', 'Figma designer', 'team_sapna.jpeg', 'figma'],
+  ['Rakesh', 'Graphic designer', 'team_rakesh.jpeg', 'graphic'],
+  ['Kashish Jain', 'Graphic designer', 'team_kashish_jain.jpeg', 'graphic'],
+  ['Kashish Patel', 'Graphic designer', 'team_kashish_patel.jpeg', 'graphic'],
+  ['Akhil', 'Video editor', 'team_akhil.jpeg', 'video'],
   ['Vishal', 'Video editor', '', 'video'],
-  ['Aakash', 'Social media manager', 'team_aakash.webp', 'social'],
-  ['Jiya', 'Social media manager', 'team_jiya.webp', 'social'],
+  ['Aakash', 'Social media manager', 'team_aakash.jpeg', 'social'],
+  ['Jiya', 'Social media manager', 'team_jiya.jpeg', 'social'],
   ['Kewal', 'SEO specialist', '', 'seo'],
-  ['Nikita', 'Performance marketing', '', 'perf'],
+  ['Nikita', 'Performance marketing', 'team_nikita.jpeg', 'perf'],
 ];
 
 export const TIMELINE: Year[] = [

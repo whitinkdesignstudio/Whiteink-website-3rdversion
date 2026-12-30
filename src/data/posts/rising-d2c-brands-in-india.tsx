@@ -4,6 +4,7 @@ import { type Post } from '../../types';
 export const post: Post = {
   id: 'rising-d2c-brands-in-india',
   c: 'd2c',
+  im: 'blog_d2c',
   grp: 'D2C and commerce',
   sv: ['d2c-marketing'],
   trend: 1,

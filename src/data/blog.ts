@@ -20,6 +20,11 @@ const ASK: Record<string, string> = {
   video: 'Need a reel, podcast or ad film?',
   event: 'Planning a garba, launch or stall?',
 };
+const THUMBS = new Set(['blog_perf', 'blog_d2c', 'blog_seo', 'blog_healthcare', 'blog_whap-auto']);
 export const askLine = (p: Post) => ASK[p.c];
 export const postImage = (p: Post) => p.im || 'b_' + p.c;
+export const postThumb = (p: Post) => {
+  const img = postImage(p);
+  return THUMBS.has(img) ? `${img}_thumb` : img;
+};
 export const POST_GROUPS = [...new Set(POSTS.map((p) => p.grp ?? ''))];
