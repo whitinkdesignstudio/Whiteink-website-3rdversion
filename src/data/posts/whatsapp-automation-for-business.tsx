@@ -2,7 +2,7 @@ import { DataTable } from '../../components/ArticleParts';
 import { type Post } from '../../types';
 export const post: Post = {
   id: 'whatsapp-automation-for-business',
-  im: 'm_vioniq',
+  im: 'blog_whap-auto',
   c: 'wa',
   grp: 'Websites and technology',
   sv: ['whatsapp-automation', 'crm-development'],

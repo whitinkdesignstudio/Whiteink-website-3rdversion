@@ -4,7 +4,13 @@ export function PersonCard({ m }: { m: Person }) {
   return (
     <div className="card">
       <img
-        src={`/img/${m[2] || 'p_' + m[3]}.webp`}
+        src={
+          m[2]
+            ? m[2].includes('.')
+              ? `/img/${m[2]}`
+              : `/img/${m[2]}.webp`
+            : `/img/p_${m[3]}.webp`
+        }
         alt={m[2] ? m[0] : 'Placeholder for the photo of ' + m[0]}
         loading="lazy"
       />

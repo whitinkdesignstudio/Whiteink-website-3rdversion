@@ -13,18 +13,22 @@ export function Reviews() {
         t="What our *clients say*"
         text="Watch them, or read their words on Google."
         images={[
-          'f_aakash',
-          'v_harshil',
-          'c_dishant2',
-          'f_spec',
-          'c_bali',
-          'f_kaushal',
-          'v_ketan',
-          's_harshil',
-          'v_dishant2',
-          'c_dishant4',
-          'v_jainam',
-          'c_spec1',
+          'lg_zydus',
+          'lg_reckeweg-india',
+          'lg_hevert',
+          'lg_vioniq',
+          'lg_wellscience',
+          'lg_wandfragrance',
+          'lg_pmaurajewels',
+          'lg_pushpam',
+          'lg_sriyaajewel',
+          'lg_jainam',
+          'lg_genzatri',
+          'lg_gplusevents',
+          'lg_dishant',
+          'lg_felkeremedies',
+          'lg_devikrupakidswear',
+          'lg_airvionengineers',
         ]}
       >
         <A

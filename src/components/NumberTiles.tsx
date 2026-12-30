@@ -25,7 +25,7 @@ export function NumberTiles() {
       ))}
       {SMALL.map(([n, what]) => (
         <div
-          className="text-mut grid content-end px-1 py-1.5 text-center phone:text-[13px] phone:[overflow-wrap:anywhere]"
+          className="text-mut grid content-start px-1 py-1.5 text-center phone:text-[13px] phone:[overflow-wrap:anywhere]"
           key={what}
         >
           <b className="[color:transparent] [-webkit-background-clip:text]">{n}</b>

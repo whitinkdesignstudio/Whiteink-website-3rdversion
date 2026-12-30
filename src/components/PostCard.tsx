@@ -9,7 +9,7 @@ export function PostCard({ p, hidden }: { p: Post; hidden?: boolean }) {
       hidden={hidden}
     >
       <img
-        className="h-29.5 w-29.5 flex-none rounded-[14px] object-cover phone:h-auto phone:w-23 phone:self-stretch"
+        className="h-24 w-auto max-w-44 flex-none rounded-[14px] object-contain phone:h-20 phone:max-w-32"
         src={`/img/${postImage(p)}.webp`}
         alt={p.alt}
         loading="lazy"

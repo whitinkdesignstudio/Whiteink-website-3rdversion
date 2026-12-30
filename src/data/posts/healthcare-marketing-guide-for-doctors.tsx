@@ -2,7 +2,7 @@ import { DataTable } from '../../components/ArticleParts';
 import { type Post } from '../../types';
 export const post: Post = {
   id: 'healthcare-marketing-guide-for-doctors',
-  im: 'c_reck3',
+  im: 'blog_healthcare',
   c: 'health',
   grp: 'Healthcare',
   sv: ['healthcare-marketing'],

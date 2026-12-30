@@ -1,41 +1,34 @@
-import { type CSSProperties } from 'react';
-import { Banner } from '../components/Banner';
+import { GrowthTimeline } from '../components/GrowthTimeline';
 import { Heading } from '../components/Heading';
 import { Mark } from '../components/Mark';
 import { NumberTiles } from '../components/NumberTiles';
 import { Page } from '../components/Page';
 import { PersonCard } from '../components/PersonCard';
 import { SwipeRow } from '../components/SwipeRow';
-import { FOUNDERS, RULES, SAY, TEAM, TIMELINE } from '../data/site';
+import { FOUNDERS, RULES, SAY, TEAM } from '../data/site';
 import { A, JumpLink } from '../lib/links';
 
 export function About() {
   return (
     <Page view="about">
-      <Banner
-        t="We ink brands. *We have since 2018.*"
-        text="A creative and digital marketing agency in Mithakhali, Ahmedabad."
-        images={[
-          'o_team1',
-          'r_box',
-          'c_dishant4',
-          'o_team2',
-          'c_vaama4',
-          'o_out',
-          'b_d2c',
-          'r_stall',
-          't_forum-studio',
-          'c_kore1',
-          't_sarthak-studio',
-          'r_flower',
-        ]}
-      >
-        <div className="mt-5 flex flex-wrap gap-3.5">
-          <JumpLink to="team" className="btn">
-            Meet the team
-          </JumpLink>
+      <section className="bn relative items-center overflow-hidden [background:linear-gradient(100deg,#fff_22%,var(--color-soft))]">
+        <div className="phone:px-gutter relative z-[2] w-[50%] phone:w-auto phone:pt-0 phone:pb-4">
+          <Heading as="h1" t="We ink brands. *We have since 2018.*" />
+          <p className="lead text-mut mt-3.5 max-w-[32em] phone:mt-2.5">
+            A creative and digital marketing agency in Mithakhali, Ahmedabad.
+          </p>
+          <div className="mt-5 flex flex-wrap gap-3.5">
+            <JumpLink to="team" className="btn">
+              Meet the team
+            </JumpLink>
+          </div>
         </div>
-      </Banner>
+        <img
+          src="/img/aboutbanner.webp"
+          alt="White Ink team working at the Mithakhali studio in Ahmedabad"
+          className="pointer-events-none absolute top-0 right-0 bottom-0 h-full w-[68%] object-cover object-center [-webkit-mask-image:linear-gradient(90deg,transparent_0%,rgba(0,0,0,0.45)_36%,#000_72%)] [mask-image:linear-gradient(90deg,transparent_0%,rgba(0,0,0,0.45)_36%,#000_72%)] phone:relative phone:inset-auto phone:mt-2 phone:h-56 phone:w-full phone:rounded-[16px] phone:[-webkit-mask-image:none] phone:[mask-image:none]"
+        />
+      </section>
       <section className="band grid grid-cols-[220px_1fr] items-center gap-[clamp(28px,6vw,96px)] bg-transparent bg-none phone:grid-cols-[86px_1fr] phone:items-start phone:gap-4">
         <img
           className="m-auto w-47.5 phone:m-0 phone:w-21.5"
@@ -53,34 +46,7 @@ export function About() {
           </p>
         </div>
       </section>
-      <section className="band cream">
-        <div className="top flex flex-wrap items-center justify-between gap-7 phone:gap-3">
-          <Heading as="h2" t="One desk in 2022, *sixteen today*" />
-          <p className="mut">The taller the bar, the bigger the team.</p>
-        </div>
-        <SwipeRow as="ol" className="growth grid-cols-6 items-end phone:items-end" id="tl">
-          {TIMELINE.map((t, k) => (
-            <li
-              className="flex flex-col [border-bottom:0] phone:[flex:0_0_40vw] phone:snap-start"
-              key={k}
-              style={{ '--n': t[3] || 1 } as CSSProperties}
-            >
-              <div className="flex h-[calc(34px_+_var(--n)_*_9.5px)] [transform-origin:bottom] [align-items:baseline] gap-1.5 overflow-hidden [border-radius:14px_14px_0_0] px-3.5 py-1 text-[#2b1d06] [background:linear-gradient(#e8c869,#a37a22)]">
-                {t[3] ? (
-                  <>
-                    <b>{t[3]}</b>
-                    <i className="not-italic">people</i>
-                  </>
-                ) : null}
-              </div>
-              <h3 className="border-t-gold text-gt border-t-[3px] border-solid pt-2.5">{t[0]}</h3>
-              <p className="text-mut mt-0.5 min-h-[5.8em] leading-[1.45]">
-                <strong className="text-ink font-semibold">{t[1]}.</strong> {t[2]}
-              </p>
-            </li>
-          ))}
-        </SwipeRow>
-      </section>
+      <GrowthTimeline />
       <section className="band">
         <Heading as="h2" className="mb" t="White Ink *in numbers*" />
         <div className="bento grid grid-cols-8 gap-3 phone:grid-cols-4 phone:gap-2" id="nums">
@@ -120,15 +86,17 @@ export function About() {
       </section>
       <section className="band cream">
         <Heading as="h2" className="mb" t="Four rules *for every design*" />
-        <SwipeRow className="g4 grid-cols-4 max-[1000px]:grid-cols-2" id="rules">
+        <div className="grid grid-cols-4 gap-8 max-[1000px]:grid-cols-2 phone:grid-cols-1 phone:gap-6" id="rules">
           {RULES.map((r, i) => (
-            <div key={i} className="card step bg-white px-5 py-4.5">
-              <b className="text-gold mb-1.5 block">{i + 1}</b>
-              <h3>{r[0]}</h3>
-              <p className="mut mt-2">{r[1]}</p>
+            <div key={i} className="border-t-gold border-t-2 pt-5">
+              <span className="font-display text-gold block text-4xl leading-none font-medium">
+                0{i + 1}
+              </span>
+              <h3 className="text-ink mt-3">{r[0]}</h3>
+              <p className="mut mt-2 leading-relaxed">{r[1]}</p>
             </div>
           ))}
-        </SwipeRow>
+        </div>
       </section>
       <section className="band say grid grid-cols-[1fr_1.2fr] gap-10 bg-transparent bg-none phone:grid-cols-[1fr] phone:gap-3.5">
         <div>
@@ -147,12 +115,12 @@ export function About() {
           ))}
         </ul>
       </section>
-      <section className="band cream grid grid-cols-[150px_1fr_300px] items-center gap-8 phone:grid-cols-[96px_1fr] phone:gap-4">
+      <section className="band cream grid grid-cols-[380px_1fr] items-center gap-8 max-[900px]:grid-cols-[260px_1fr] phone:grid-cols-1 phone:gap-4">
         <img
-          className="h-52.5 w-full rounded-[18px] object-cover phone:h-32.5"
+          className="h-64 w-full rounded-[18px] object-cover object-center phone:h-52"
           loading="lazy"
-          src="/img/o_award.webp"
-          alt="Trophies and certificates on a shelf in the White Ink office"
+          src="/img/about_awards_podium.jpg"
+          alt="Three White Ink awards displayed together on a podium"
         />
         <div>
           <Heading as="h2" t="Awards from JITO and HCCT, *two years in a row*" />
@@ -160,12 +128,6 @@ export function About() {
             A corner of our Mithakhali office, with the shelf we look at every day.
           </p>
         </div>
-        <img
-          className="h-52.5 w-full rounded-[18px] object-cover phone:hidden phone:h-32.5"
-          loading="lazy"
-          src="/img/o_out.webp"
-          alt="6th Avenue building in Mithakhali, Ahmedabad"
-        />
       </section>
     </Page>
   );

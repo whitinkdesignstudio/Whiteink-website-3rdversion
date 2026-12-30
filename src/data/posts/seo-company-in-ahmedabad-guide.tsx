@@ -3,7 +3,7 @@ import { A } from '../../lib/links';
 import { type Post } from '../../types';
 export const post: Post = {
   id: 'seo-company-in-ahmedabad-guide',
-  im: 'w_hevert',
+  im: 'blog_seo',
   c: 'seo',
   grp: 'Digital marketing',
   sv: ['seo', 'online-reputation-management'],

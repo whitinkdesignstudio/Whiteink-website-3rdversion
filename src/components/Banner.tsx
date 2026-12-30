@@ -29,7 +29,11 @@ export function Banner({ t, text, images, small, children }: Props) {
               <p className="grid gap-3 phone:gap-2">
                 {[...mine, ...mine].map((x, i) => (
                   <img
-                    className="aspect-[1/1.12] w-full rounded-[14px]"
+                    className={
+                      x.startsWith('lg_')
+                        ? 'border-line aspect-square w-full rounded-[12px] border bg-white object-contain p-2.5 shadow-xs'
+                        : 'aspect-[1/1.12] w-full rounded-[14px]'
+                    }
                     key={i}
                     src={`/img/${x}.webp`}
                     alt=""
