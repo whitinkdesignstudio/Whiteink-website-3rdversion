@@ -1,0 +1,33 @@
+@import "tailwindcss";
+@import "./styles/animations.css";
+@import "./styles/components.css" layer(components);
+
+/* White Ink colours, fonts and sizes. Change them here and the whole site follows.
+   Use them as classes: text-gold, bg-cream, font-display, text-f2, px-gutter. */
+@custom-variant phone (@media (max-width: 760px));
+
+@theme {
+  --color-white: #fff;
+  --color-cream: #faf8f3;
+  --color-soft: #f7edd3;
+  --color-gold: #b8962e;
+  --color-gt: #7d5e0c;
+  --color-btn: #e2c36c;
+  --color-ink: #3a2a0c;
+  --color-mut: #6a5a3c;
+  --color-line: #e6dfcf;
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: Montserrat, system-ui, sans-serif;
+  --spacing-gutter: max(5vw, 16px, calc(50vw - 640px));
+  --text-f1: clamp(38px, 4.3vw, 60px);
+  --text-f2: clamp(28px, 2.9vw, 40px);
+  --text-f3: 22px;
+  --text-f4: 16px;
+  --ease-ink: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+:root {
+  color-scheme: light;
+  --dark: linear-gradient(115deg, #1b1204, #4a340b 38%, #a37a22 78%, #d9b04e);
+  --au: linear-gradient(95deg, #8a6410, #c0912c 55%, #8a6410);
+}

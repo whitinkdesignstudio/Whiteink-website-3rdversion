@@ -1,0 +1,45 @@
+import { type ReactNode } from 'react';
+import { Heading } from './Heading';
+type Props = { t: string; text: string; images: string[]; small?: boolean; children?: ReactNode };
+
+/** Top of a page: heading, one line, buttons, and a moving wall of our own work. */
+export function Banner({ t, text, images, small, children }: Props) {
+  const columns = small ? 3 : 4;
+  return (
+    <section
+      className={
+        small
+          ? 'bn sm relative items-center overflow-hidden [background:linear-gradient(100deg,#fff_20%,var(--color-soft))]'
+          : 'bn relative items-center overflow-hidden [background:linear-gradient(100deg,#fff_20%,var(--color-soft))]'
+      }
+    >
+      <div className="phone:px-gutter relative z-[2] w-[50%] phone:w-auto phone:pt-0 phone:pb-4">
+        <Heading as="h1" t={t} />
+        <p className="lead text-mut mt-3.5 max-w-[32em] phone:mt-2.5">{text}</p>
+        {children}
+      </div>
+      <div
+        className="wall absolute top-0 right-0 bottom-0 flex w-[52%] [transform:rotate(4deg)_scale(1.14)] gap-3 [-webkit-mask:linear-gradient(90deg,#0000,#000_34%)] [mask:linear-gradient(90deg,#0000,#000_34%)] phone:relative phone:w-full phone:transform-none phone:gap-2 phone:overflow-hidden phone:px-2 phone:py-0 phone:[-webkit-mask:linear-gradient(#0000,#000_22%)] phone:[mask:linear-gradient(#0000,#000_22%)]"
+        aria-hidden="true"
+      >
+        {Array.from({ length: columns }, (_, c) => {
+          const mine = images.filter((_, i) => i % columns === c);
+          return (
+            <div className="flex-1 overflow-visible" key={c}>
+              <p className="grid gap-3 phone:gap-2">
+                {[...mine, ...mine].map((x, i) => (
+                  <img
+                    className="aspect-[1/1.12] w-full rounded-[14px]"
+                    key={i}
+                    src={`/img/${x}.webp`}
+                    alt=""
+                  />
+                ))}
+              </p>
+            </div>
+          );
+        })}
+      </div>
+    </section>
+  );
+}
