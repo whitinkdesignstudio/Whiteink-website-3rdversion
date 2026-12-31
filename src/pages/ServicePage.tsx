@@ -264,7 +264,8 @@ export function ServicePage() {
             <SwipeRow arrows className="row">
               {cl.map((c, i) => {
                 const v = c.sv.find((v) => v[2] === s.id),
-                  k = CI[c.id];
+                  k = CI[c.id],
+                  cardImg = c.id === 'sriyaa-jewels' ? k[0] : `cl_${c.id}`;
                 return (
                   <A
                     key={i}
@@ -273,12 +274,12 @@ export function ServicePage() {
                     style={{ '--k': c.c } as CSSProperties}
                   >
                     <span
-                      className={k[0] ? 'block h-37.5 overflow-hidden' : 'no block h-37.5 overflow-hidden'}
+                      className={cardImg ? 'block h-37.5 overflow-hidden' : 'no block h-37.5 overflow-hidden'}
                     >
-                      {k[0] ? (
+                      {cardImg ? (
                         <img
                           className="h-full w-full"
-                          src={img(k[0])}
+                          src={img(cardImg)}
                           alt={`${c.n}, work by White Ink`}
                           loading="lazy"
                         />
