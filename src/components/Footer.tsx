@@ -1,6 +1,6 @@
 import { A, img } from '../lib/links';
 
-const iconClass = 'text-gt mt-0.5 h-4 w-4 shrink-0';
+const iconClass = 'text-gt h-4 w-4 shrink-0';
 
 export function Footer() {
   return (
@@ -111,7 +111,7 @@ export function Footer() {
         <div>
           <h3>Talk to us</h3>
           <ul className="space-y-2.5">
-            <li className="flex items-start gap-2.5">
+            <li className="flex items-center gap-2.5">
               <svg
                 className={iconClass}
                 viewBox="0 0 24 24"
@@ -126,7 +126,7 @@ export function Footer() {
               </svg>
               <a href="tel:+918160511477">+91 81605 11477</a>
             </li>
-            <li className="flex items-start gap-2.5">
+            <li className="flex items-center gap-2.5">
               <svg
                 className={iconClass}
                 viewBox="0 0 24 24"
@@ -141,7 +141,7 @@ export function Footer() {
               </svg>
               <a href="tel:+918000212112">+91 80002 12112</a>
             </li>
-            <li className="flex items-start gap-2.5">
+            <li className="flex items-center gap-2.5">
               <svg
                 className={iconClass}
                 viewBox="0 0 24 24"
@@ -157,7 +157,7 @@ export function Footer() {
               </svg>
               <a href="mailto:connect@whiteinkdesignstudio.com">connect@whiteinkdesignstudio.com</a>
             </li>
-            <li className="flex items-start gap-2.5">
+            <li className="flex items-center gap-2.5">
               <svg
                 className={iconClass}
                 viewBox="0 0 24 24"
@@ -173,7 +173,7 @@ export function Footer() {
               </svg>
               <span>302, 6th Avenue, Mithakhali, Ahmedabad 380009</span>
             </li>
-            <li className="flex items-start gap-2.5">
+            <li className="flex items-center gap-2.5">
               <svg
                 className={iconClass}
                 viewBox="0 0 24 24"

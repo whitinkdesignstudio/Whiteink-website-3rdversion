@@ -40,10 +40,15 @@ const THUMBS = new Set([
   'blog_web',
   'blog_whap-auto',
 ]);
+const THUMB_OVERRIDE: Record<string, string> = {
+  blog_perf: 'performance marketing.png',
+};
+
 export const askLine = (p: Post) => ASK[p.c];
 export const postImage = (p: Post) => p.im || 'b_' + p.c;
 export const postThumb = (p: Post) => {
-  const img = postImage(p);
-  return THUMBS.has(img) ? `${img}_thumb` : img;
+  const im = postImage(p);
+  if (THUMB_OVERRIDE[im]) return THUMB_OVERRIDE[im];
+  return THUMBS.has(im) ? `${im}_thumb` : im;
 };
 export const POST_GROUPS = [...new Set(POSTS.map((p) => p.grp ?? ''))];

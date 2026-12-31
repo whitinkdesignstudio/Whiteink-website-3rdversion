@@ -5,7 +5,7 @@ const PLATFORMS = [
   { name: 'Behance', href: 'https://www.behance.net', icon: asset('/img/plat_behance.svg') },
   { name: 'Fiverr', href: 'https://www.fiverr.com', icon: asset('/img/plat_fiverr.svg') },
   { name: 'Upwork', href: 'https://www.upwork.com', icon: asset('/img/plat_upwork.svg') },
-  { name: 'Justdial', href: 'https://www.justdial.com', icon: asset('/img/plat_justdial.ico') },
+  { name: 'Justdial', href: 'https://www.justdial.com', icon: asset('/img/plat_justdial.svg') },
 ];
 
 /** Compact, vertically centered "Also available on" bar placed below the FAQ section. */

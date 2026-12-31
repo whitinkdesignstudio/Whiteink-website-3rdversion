@@ -9,7 +9,17 @@ import { BIGQ, GOOGLE, GREV, REELS, REVS, SHOW_EMPTY, WORK } from '../data/site'
 import { A } from '../lib/links';
 import { gild } from '../lib/text';
 
-const GROUPS_SHOWN = WORK.filter((w) => w[0] !== 'Posts and ads')
+const HIDDEN_GROUPS = new Set([
+  'Posts and ads',
+  'Before and after',
+  'Packaging and print',
+  'Photo shoots',
+  'Reel covers',
+  'Client results',
+  'Events and stalls',
+]);
+
+const GROUPS_SHOWN = WORK.filter((w) => !HIDDEN_GROUPS.has(w[0]))
   .map((w) => [w, w[3].filter((x) => x[0] || SHOW_EMPTY)] as const)
   .filter((w) => w[1].length);
 

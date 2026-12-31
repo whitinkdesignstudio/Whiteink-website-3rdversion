@@ -836,7 +836,6 @@ export const CLIENTS: Client[] = [
     sv: [
       ['Logo design', 'A handwritten monogram with a diamond', 'logo-design'],
       ['Shopify store design', 'Store and buying steps', 'shopify-store-design'],
-      ['SEO', 'Google setup', 'seo'],
       ['Product photography', 'Pieces on deep velvet', 'product-photography'],
     ],
     im: [
@@ -1640,7 +1639,6 @@ export const CLIENTS: Client[] = [
       ['Social media', 'Reels that start with a question', 'social-media-marketing'],
       ['Performance marketing', 'Meta ads for enquiries', 'performance-marketing'],
       ['Website design', 'Redesign', 'website-design'],
-      ['SEO', 'Google and AI search', 'seo'],
     ],
     im: [['w_bright', 'The live website']],
     li: [

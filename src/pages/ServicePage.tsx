@@ -98,6 +98,8 @@ const PERF_EXCLUDE = new Set([
   'dravyaveda',
 ]);
 
+const SEO_PRIORITY = ['dr-reckeweg-india', 'mystery-mentor', 'jainam-tours'];
+
 export function ServicePage() {
   const { id } = useParams();
   const s = SERVICES.find((x) => x.id === id);
@@ -107,7 +109,13 @@ export function ServicePage() {
   const cl =
     s.id === 'performance-marketing'
       ? rawCl.filter((c) => !c.sv.some((v) => v[2] === 'd2c-marketing') && !PERF_EXCLUDE.has(c.id))
-      : rawCl;
+      : s.id === 'seo'
+        ? [...rawCl].sort((a, b) => {
+            const ai = SEO_PRIORITY.indexOf(a.id);
+            const bi = SEO_PRIORITY.indexOf(b.id);
+            return (ai === -1 ? 999 : ai) - (bi === -1 ? 999 : bi);
+          })
+        : rawCl;
   const im = SI[s.id].split(' '),
     more = (s.c ?? s.get.map((g): [string, string] => [g, ''])).slice(0, 8),
     post = POSTS.filter((p) => p.sv?.includes(s.id)).slice(0, 3);
@@ -118,11 +126,13 @@ export function ServicePage() {
     <Page view="dyn">
       <article>
         <Banner t={s.k.replace(/( in Ahmedabad)$/, '*$1*').replace('* ', ' *')} text={s.p} images={wall}>
-          <div className="mt-5 flex flex-wrap gap-3.5">
-            <A className="btn" href="/contact">
-              Get a quote
-            </A>
-          </div>
+          {s.id === 'seo' || s.id === 'd2c-marketing' ? null : (
+            <div className="mt-5 flex flex-wrap gap-3.5">
+              <A className="btn" href="/contact">
+                Get a quote
+              </A>
+            </div>
+          )}
         </Banner>
         <section className="st1 px-gutter py-[clamp(36px,3.8vw,56px)] text-center text-white">
           <InkText>{s.t}</InkText>

@@ -1,3 +1,4 @@
+import { img } from '../lib/links';
 import { Heading } from './Heading';
 
 const PARTNERS = [
@@ -72,6 +73,28 @@ const PARTNERS = [
       </div>
     ),
   },
+  {
+    name: 'JITO Ahmedabad',
+    logo: (
+      <img
+        src={img('partner_jito.png')}
+        alt="JITO Ahmedabad"
+        className="h-11 w-auto object-contain"
+        loading="lazy"
+      />
+    ),
+  },
+  {
+    name: 'GoKwik',
+    logo: (
+      <img
+        src={img('partner_gokwik.png')}
+        alt="GoKwik"
+        className="h-10 w-auto object-contain"
+        loading="lazy"
+      />
+    ),
+  },
 ];
 
 /** Clean borderless partner logo grid matching the reference layout. */
@@ -82,7 +105,7 @@ export function PartnersSection() {
         <div className="border-line border-r pr-8 max-[900px]:border-r-0 max-[900px]:pr-0">
           <Heading as="h2" t="Our *partners*" />
         </div>
-        <div className="grid grid-cols-4 items-center gap-x-6 gap-y-8 py-4 max-[900px]:grid-cols-2 phone:grid-cols-2">
+        <div className="grid grid-cols-3 items-center gap-x-6 gap-y-8 py-4 max-[900px]:grid-cols-2 phone:grid-cols-2">
           {PARTNERS.map((p) => (
             <div key={p.name} className="flex items-center justify-center py-2">
               {p.logo}
