@@ -125,7 +125,12 @@ export function ServicePage() {
   return (
     <Page view="dyn">
       <article>
-        <Banner t={s.k.replace(/( in Ahmedabad)$/, '*$1*').replace('* ', ' *')} text={s.p} images={wall}>
+        <Banner
+          t={s.k.replace(/( in Ahmedabad)$/, '*$1*').replace('* ', ' *')}
+          text={s.p}
+          bannerImage={`banner_${s.id}.webp`}
+          images={wall}
+        >
           {s.id === 'seo' || s.id === 'd2c-marketing' ? null : (
             <div className="mt-5 flex flex-wrap gap-3.5">
               <A className="btn" href="/contact">

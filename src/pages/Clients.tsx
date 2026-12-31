@@ -57,6 +57,7 @@ export function Clients() {
       <Banner
         t="200+ brands *have worked with White Ink*"
         text="Hospitals, jewellers, D2C brands, garba nights and exporters. Every logo opens a story."
+        bannerImage="banner_clients.webp"
         images={[
           'c_vioniq1',
           'v_ananta2',

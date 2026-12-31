@@ -9,6 +9,7 @@ export function Services() {
       <Banner
         t="Marketing and design services *in Ahmedabad*"
         text="Branding, websites, ads, SEO, packaging, shoots and events from one team."
+        bannerImage="banner_services.webp"
         images={[
           'c_vioniq2',
           's_felke',

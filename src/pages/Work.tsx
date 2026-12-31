@@ -29,6 +29,7 @@ export function Work() {
       <Banner
         t="Our work, *drop by drop*"
         text="Websites, brands, packs, shoots, reels and client reviews from one table in Mithakhali."
+        bannerImage="banner_work.webp"
         images={[
           'c_pmaura4',
           'c_vioniq1',

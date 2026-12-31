@@ -12,6 +12,7 @@ export function Reviews() {
       <Banner
         t="What our *clients say*"
         text="Watch them, or read their words on Google."
+        bannerImage="banner_reviews.webp"
         images={[
           'lg_zydus',
           'lg_reckeweg-india',

@@ -62,6 +62,7 @@ export function Blog() {
         t="Marketing guides for *Ahmedabad businesses*"
         text="Branding, websites, SEO, ads, shoots and events, in plain words."
         small
+        bannerImage="banner_blog.webp"
         images={[
           'c_vaama_logo',
           'v_genz3',
