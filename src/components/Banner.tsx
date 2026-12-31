@@ -6,24 +6,36 @@ type Props = {
   text: string;
   images: string[];
   bannerImage?: string;
+  bannerClassName?: string;
+  sectionClassName?: string;
   small?: boolean;
   children?: ReactNode;
 };
 
 /** Top of a page: heading, one line, buttons, and either a banner image or a moving wall of our own work. */
-export function Banner({ t, text, images, bannerImage, small, children }: Props) {
+export function Banner({
+  t,
+  text,
+  images,
+  bannerImage,
+  bannerClassName,
+  sectionClassName,
+  small,
+  children,
+}: Props) {
   const columns = small ? 3 : 4;
   return (
     <section
       className={
-        small
+        sectionClassName ??
+        (small
           ? 'bn sm relative items-center overflow-hidden [background:linear-gradient(100deg,#fff_20%,var(--color-soft))]'
-          : 'bn relative items-center overflow-hidden [background:linear-gradient(100deg,#fff_20%,var(--color-soft))]'
+          : 'bn relative items-center overflow-hidden [background:linear-gradient(100deg,#fff_20%,var(--color-soft))]')
       }
     >
       <div
         className={
-          bannerImage
+          bannerClassName
             ? 'phone:px-gutter relative z-[2] w-[42%] max-[1024px]:w-[48%] phone:w-auto phone:pt-0 phone:pb-4'
             : 'phone:px-gutter relative z-[2] w-[50%] phone:w-auto phone:pt-0 phone:pb-4'
         }
@@ -37,7 +49,10 @@ export function Banner({ t, text, images, bannerImage, small, children }: Props)
           src={img(bannerImage)}
           alt=""
           aria-hidden="true"
-          className="pointer-events-none absolute top-0 right-0 bottom-0 h-full w-[66%] max-[1024px]:w-[58%] object-cover object-right [-webkit-mask-image:linear-gradient(90deg,transparent_0%,#000_20%)] [mask-image:linear-gradient(90deg,transparent_0%,#000_20%)] phone:relative phone:inset-auto phone:mt-2 phone:h-44 phone:w-full phone:rounded-[16px] phone:object-cover phone:object-right phone:[-webkit-mask-image:none] phone:[mask-image:none]"
+          className={
+            bannerClassName ??
+            'pointer-events-none absolute inset-0 h-full w-full object-cover object-right phone:relative phone:inset-auto phone:mt-2 phone:h-48 phone:w-full phone:rounded-[16px] phone:object-[78%_center]'
+          }
         />
       ) : (
         <div
