@@ -649,7 +649,7 @@ export const SI: Record<string, string> = {
   'online-reputation-management': 'f_aakash w_zydus f_spec b_guide o_award f_kaushal',
   'performance-marketing': 'a_aura c_reck1 s_vioniq v_wand b_web a_well',
   'social-media-marketing': 'c_vaama3 c_setu1 c_pushpam v_mandap c_kore2 c_jainam',
-  seo: 'w_hevert w_zydus s_harshil b_guide w_woman o_out',
+  seo: 'seo_audit.png w_zydus s_harshil b_guide w_woman o_out',
   'influencer-marketing': 'v_wand v_ananta v_dishant v_mandap2 v_genz2 v_vioniq',
   'd2c-marketing': 'c_vioniq2 a_vioniq s_vioniq a_aura v_wand c_unfold',
   'healthcare-marketing': 'v_harshil s_harshil v_ketan c_zydus w_woman c_setu2',
