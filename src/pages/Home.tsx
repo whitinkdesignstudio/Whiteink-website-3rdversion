@@ -43,7 +43,7 @@ export function Home() {
           <Heading
             className="m-auto max-w-[24em] phone:text-balance"
             as="h2"
-            t="Branding, websites and digital marketing for *200+ brands in Ahmedabad, Gujarat and India*"
+            t="Branding, websites and digital marketing for *200+ brands in Ahmedabad, India, UK & US*"
           />
         </section>
         <section className="px-0 pt-0 pb-6.5 phone:pb-4.5" id="mq" aria-label="Client logos">
@@ -104,9 +104,9 @@ export function Home() {
               key={i}
               href={servicePath(g.a)}
             >
-              <span className="bg-cream block aspect-[2/1] w-full overflow-hidden rounded-[18px]">
+              <span className="bg-cream block aspect-[1575/999] w-full overflow-hidden rounded-[18px]">
                 <img
-                  className="pointer-events-none static top-[50%] right-[3%] z-[2] h-full w-full transform-none object-contain object-center opacity-100 phone:block"
+                  className="pointer-events-none static top-[50%] right-[3%] z-[2] h-full w-full transform-none object-cover object-center opacity-100 phone:block"
                   src={img(GI[i])}
                   alt={`${g.t} by White Ink`}
                   loading="lazy"

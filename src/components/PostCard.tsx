@@ -3,7 +3,7 @@ import { A, img, postPath } from '../lib/links';
 import { type Post } from '../types';
 export function PostCard({ p, hidden }: { p: Post; hidden?: boolean }) {
   const thumb = postThumb(p);
-  const isContain = thumb.endsWith('.png');
+  const isContain = thumb.endsWith('.png') || thumb.endsWith('.jpg');
   return (
     <A
       className="bc border-t-line items-center gap-4 border-t border-solid px-0 py-2.5 phone:rounded-[18px] phone:border-0 phone:p-2.5"

@@ -4,7 +4,11 @@ const iconClass = 'text-gt h-4 w-4 shrink-0';
 
 export function Footer() {
   return (
-    <footer>
+    <footer className="relative">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute top-0 right-0 left-0 h-[2px] bg-gradient-to-r from-transparent via-[#b8962e] to-transparent"
+      />
       <div className="grid grid-cols-[1.4fr_1fr_1fr_1.4fr] gap-7 max-[800px]:grid-cols-2 phone:grid-cols-[1fr] phone:gap-3.5">
         <div>
           <img

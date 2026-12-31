@@ -37,20 +37,6 @@ const PARTNERS = [
     ),
   },
   {
-    name: 'Meta',
-    logo: (
-      <div className="flex items-center gap-2.5">
-        <svg className="h-7 w-auto" viewBox="0 0 54 36" fill="none" aria-hidden="true">
-          <path
-            d="M15 4C8.8 4 4 10 4 17.8c0 6.8 4 12 9.8 12 4.4 0 7.7-2.8 11.4-8.9l1.8-3.1 1.8 3.1c3.7 6.1 7 8.9 11.4 8.9 5.8 0 9.8-5.2 9.8-12C50 10 45.2 4 39 4c-4.2 0-7.6 2.7-11 7.8l-1 1.7-1-1.7C22.6 6.7 19.2 4 15 4zm0 5.4c2.3 0 4.5 1.8 7.1 5.9l2.2 3.5-2.2 3.5c-2.6 4.1-4.8 5.8-7.1 5.8-3.2 0-5.5-2.8-5.5-6.6 0-4.4 2.3-12.1 5.5-12.1zm24 0c3.2 0 5.5 7.7 5.5 12.1 0 3.8-2.3 6.6-5.5 6.6-2.3 0-4.5-1.7-7.1-5.8l-2.2-3.5 2.2-3.5c2.6-4.1 4.8-5.9 7.1-5.9z"
-            fill="#0081FB"
-          />
-        </svg>
-        <span className="text-ink text-xl font-bold tracking-tight">Meta</span>
-      </div>
-    ),
-  },
-  {
     name: 'Faster for D2C',
     logo: (
       <div className="flex items-center gap-2.5">
@@ -103,9 +89,9 @@ export function PartnersSection() {
     <section className="band">
       <div className="grid grid-cols-[240px_1fr] items-center gap-8 max-[900px]:grid-cols-1 max-[900px]:gap-5">
         <div className="border-line border-r pr-8 max-[900px]:border-r-0 max-[900px]:pr-0">
-          <Heading as="h2" t="Our *partners*" />
+          <Heading as="h2" t="Official *partnerships*" />
         </div>
-        <div className="grid grid-cols-3 items-center gap-x-6 gap-y-8 py-4 max-[900px]:grid-cols-2 phone:grid-cols-2">
+        <div className="grid grid-cols-5 items-center gap-x-6 gap-y-8 py-4 max-[1000px]:grid-cols-3 max-[700px]:grid-cols-2 phone:grid-cols-2">
           {PARTNERS.map((p) => (
             <div key={p.name} className="flex items-center justify-center py-2">
               {p.logo}

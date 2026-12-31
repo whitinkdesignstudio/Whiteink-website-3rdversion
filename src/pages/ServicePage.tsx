@@ -253,7 +253,7 @@ export function ServicePage() {
                 return (
                   <A
                     key={i}
-                    className="cc w-59 overflow-hidden rounded-[20px] bg-white pb-3.5 [box-shadow:inset_0_0_0_1px_var(--color-line)] hover:[transform:translateY(-5px)] phone:w-[60vw] phone:max-w-59"
+                    className="cc border-line hover:border-gold/70 w-59 overflow-hidden rounded-[20px] border bg-white pb-3.5 shadow-[0_12px_28px_-18px_rgba(184,150,46,0.35)] hover:[transform:translateY(-5px)] phone:w-[60vw] phone:max-w-59"
                     href={clientPath(c.id)}
                     style={{ '--k': c.c } as CSSProperties}
                   >

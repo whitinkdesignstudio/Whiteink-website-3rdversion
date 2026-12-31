@@ -32,7 +32,7 @@ export function Contact() {
             </div>
             <div className="person bg-soft grid grid-cols-[120px_1fr] overflow-hidden rounded-[20px]">
               <img
-                className="aspect-[auto] h-full w-full object-cover object-[top]"
+                className="aspect-[auto] h-full w-full origin-top scale-125 object-cover object-[50%_10%]"
                 loading="lazy"
                 src={img('contact_sarthak.png')}
                 alt="Sarthak Shah"
@@ -104,7 +104,7 @@ export function Contact() {
             >
               <path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" />
             </svg>
-            <b className="block">Outside India:</b>
+            <b className="block">Branches:</b>
             <span className="text-mut [overflow-wrap:anywhere]">UK &amp; US</span>
           </li>
           <li className="border-t-gold border-t-[2px] border-solid pt-3.5">

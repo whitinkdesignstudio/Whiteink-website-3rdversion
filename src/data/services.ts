@@ -952,7 +952,7 @@ export const SERVICES: Service[] = [
     p: 'A fast website that brings enquiries and orders.',
     w: 'D2C, doctors, hospitals, jewellery, B2B',
     t: 'We write the page before we design it. First what the visitor asks, then the order of answers, then the look.',
-    get: ['Sitemap', 'Page content', 'Design', 'Mobile version', 'Built site', 'SEO basics', 'Training'],
+    get: ['Sitemap', 'Page content', 'Design', 'Mobile version', 'Built site', 'Website migration', 'SEO basics', 'Training'],
     need: 'Logo, photos, product list, domain and hosting access',
     no: 'Hosting, domain, paid apps, product photos unless added',
     s: [

@@ -30,7 +30,7 @@ export const GROUPS: ServiceGroup[] = [
     i: 'website',
     a: 'website-design',
     s: 'Shopify, WordPress, landing pages, speed fixes',
-    l: 'Shopify stores|WordPress websites|Wix websites|Custom coded websites|Landing pages|Website redesign|UI and UX design|Website copywriting|Speed fixes|Payment and shipping setup|Booking and form setup|Website care plans|Product page design',
+    l: 'Shopify stores|WordPress websites|Wix websites|Custom coded websites|Landing pages|Website redesign|UI and UX design|Website copywriting|Speed fixes|Website migration|Payment and shipping setup|Booking and form setup|Website care plans|Product page design',
   },
   {
     t: 'Performance marketing',
@@ -242,7 +242,7 @@ export const TEAM: Person[] = [
   ['Kashish Jain', 'Graphic designer', 'team_kashish_jain.jpeg', 'graphic'],
   ['Kashish Patel', 'Graphic designer', 'team_kashish_patel.jpeg', 'graphic'],
   ['Akhil', 'Video editor', 'team_akhil.jpeg', 'video'],
-  ['Vishal', 'Video editor', '', 'video'],
+  ['Aditya', 'Video editor', '', 'video'],
   ['Aakash', 'Social media manager', 'team_aakash.jpeg', 'social'],
   ['Jiya', 'Social media manager', 'team_jiya.jpeg', 'social'],
   ['Kewal', 'SEO specialist', '', 'seo'],
@@ -730,7 +730,7 @@ export const KW: Record<string, string> = {
 
 export const GI: string[] = [
   'svc_branding.png',
-  's_vioniq',
+  'svc_websites.png',
   'svc_performance.png',
   'svc_social.png',
   'svc_seo.png',
