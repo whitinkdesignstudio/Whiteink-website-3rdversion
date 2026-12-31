@@ -1,5 +1,5 @@
 import { reelUrl } from '../data/reels';
-import { A } from '../lib/links';
+import { A, img } from '../lib/links';
 import { type Reel } from '../types';
 export function ReelCard({ r, ...rest }: { r: Reel; tabIndex?: number }) {
   return (
@@ -11,7 +11,7 @@ export function ReelCard({ r, ...rest }: { r: Reel; tabIndex?: number }) {
     >
       <img
         className="h-full w-full object-cover"
-        src={`/img/${r[0]}.webp`}
+        src={img(r[0])}
         alt={`${r[2]} reel: ${r[4]}`}
         loading="lazy"
         width={540}

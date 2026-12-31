@@ -16,7 +16,7 @@ import { SwipeRow } from '../components/SwipeRow';
 import { VideoReviewCard } from '../components/VideoReviewCard';
 import { WebsiteRing } from '../components/WebsiteRing';
 import { FAQ, GI, GROUPS, REELS, REVS } from '../data/site';
-import { A, servicePath } from '../lib/links';
+import { A, img, servicePath } from '../lib/links';
 
 export function Home() {
   return (
@@ -107,7 +107,7 @@ export function Home() {
               <span className="bg-cream block aspect-[2/1] w-full overflow-hidden rounded-[18px]">
                 <img
                   className="pointer-events-none static top-[50%] right-[3%] z-[2] h-full w-full transform-none object-contain object-center opacity-100 phone:block"
-                  src={GI[i].includes('.') ? `/img/${GI[i]}` : `/img/${GI[i]}.webp`}
+                  src={img(GI[i])}
                   alt={`${g.t} by White Ink`}
                   loading="lazy"
                 />
@@ -126,7 +126,7 @@ export function Home() {
         >
           <img
             className="absolute top-0 right-0 h-51.5 w-[62%] rounded-[0] bg-transparent bg-none object-cover object-[50%_25%] p-0 [-webkit-mask:linear-gradient(90deg,#0000,#000_45%)] [mask:linear-gradient(90deg,#0000,#000_45%)] phone:h-46.5"
-            src="/img/duo_healthcare.png"
+            src={img('duo_healthcare.png')}
             alt="Healthcare campaign by White Ink"
             loading="lazy"
           />
@@ -159,7 +159,7 @@ export function Home() {
         >
           <img
             className="absolute top-0 right-0 h-51.5 w-[62%] rounded-[0] bg-transparent bg-none object-cover object-[50%_25%] p-0 [-webkit-mask:linear-gradient(90deg,#0000,#000_45%)] [mask:linear-gradient(90deg,#0000,#000_45%)] phone:h-46.5"
-            src="/img/duo_d2c.png"
+            src={img('duo_d2c.png')}
             alt="D2C brands campaign by White Ink"
             loading="lazy"
           />

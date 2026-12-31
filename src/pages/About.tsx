@@ -6,7 +6,7 @@ import { Page } from '../components/Page';
 import { PersonCard } from '../components/PersonCard';
 import { SwipeRow } from '../components/SwipeRow';
 import { FOUNDERS, RULES, SAY, TEAM } from '../data/site';
-import { A, JumpLink } from '../lib/links';
+import { A, JumpLink, img } from '../lib/links';
 
 export function About() {
   return (
@@ -24,7 +24,7 @@ export function About() {
           </div>
         </div>
         <img
-          src="/img/aboutbanner.webp"
+          src={img('aboutbanner')}
           alt="White Ink team working at the Mithakhali studio in Ahmedabad"
           className="pointer-events-none absolute top-0 right-0 bottom-0 h-full w-[68%] object-cover object-center [-webkit-mask-image:linear-gradient(90deg,transparent_0%,rgba(0,0,0,0.45)_36%,#000_72%)] [mask-image:linear-gradient(90deg,transparent_0%,rgba(0,0,0,0.45)_36%,#000_72%)] phone:relative phone:inset-auto phone:mt-2 phone:h-56 phone:w-full phone:rounded-[16px] phone:[-webkit-mask-image:none] phone:[mask-image:none]"
         />
@@ -33,7 +33,7 @@ export function About() {
         <img
           className="m-auto w-47.5 phone:m-0 phone:w-21.5"
           loading="lazy"
-          src="/img/i_w0.webp"
+          src={img('i_w0')}
           alt="The White Ink mark, a gold W with a drop"
         />
         <div>
@@ -73,7 +73,7 @@ export function About() {
         >
           <img
             className="absolute inset-0 h-full w-full object-cover object-[50%_40%]"
-            src="/img/o_team1.webp"
+            src={img('o_team1')}
             alt="White Ink team at work in Mithakhali"
             loading="lazy"
           />
@@ -119,7 +119,7 @@ export function About() {
         <img
           className="h-64 w-full rounded-[18px] object-cover object-center phone:h-52"
           loading="lazy"
-          src="/img/about_awards_podium.jpg"
+          src={img('about_awards_podium.jpg')}
           alt="Three White Ink awards displayed together on a podium"
         />
         <div>

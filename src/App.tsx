@@ -16,7 +16,7 @@ import { Services } from './pages/Services';
 import { Work } from './pages/Work';
 import { useEffect, useRef, useState } from 'react';
 import { Route, Routes, useLocation } from 'react-router-dom';
-import { prefersCalm } from './lib/links';
+import { img, prefersCalm } from './lib/links';
 
 export function App() {
   const location = useLocation();
@@ -42,7 +42,7 @@ export function App() {
     <>
       <div id="wipe" key={ink} className={ink ? 'go' : undefined} aria-hidden="true">
         <i className="bg-soft absolute h-2.5 w-2.5 [transform:scale(0)] rounded-[50%]" />
-        <img className="relative w-11.5 opacity-0" src="/img/i_drop.webp" alt="" />
+        <img className="relative w-11.5 opacity-0" src={img('i_drop')} alt="" />
       </div>
       <Header />
       <GoldCursor />

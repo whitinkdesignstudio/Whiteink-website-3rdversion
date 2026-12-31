@@ -4,7 +4,7 @@ import { Heading } from '../components/Heading';
 import { Page } from '../components/Page';
 import { SwipeRow } from '../components/SwipeRow';
 import { CL } from '../data/site';
-import { A, clientPath } from '../lib/links';
+import { A, clientPath, img } from '../lib/links';
 
 const LOGO_SCALE: Record<string, number> = {
   'Dr-Harshil-shah': 1.23,
@@ -106,7 +106,7 @@ export function Clients() {
                     <img
                       style={{ '--s': LOGO_SCALE[b] ?? 1.22 } as React.CSSProperties}
                       className="h-16 w-full scale-[var(--s)] object-contain opacity-75 grayscale transition-all duration-300 group-hover:scale-[calc(var(--s)+0.08)] group-hover:opacity-100 group-hover:grayscale-0 phone:h-12"
-                      src={`/img/lg_${b}.webp`}
+                      src={img(`lg_${b}`)}
                       alt={a}
                       loading="lazy"
                     />

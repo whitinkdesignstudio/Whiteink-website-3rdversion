@@ -1,4 +1,5 @@
 import { type ReactNode } from 'react';
+import { img } from '../lib/links';
 import { Heading } from './Heading';
 type Props = { t: string; text: string; images: string[]; small?: boolean; children?: ReactNode };
 
@@ -35,7 +36,7 @@ export function Banner({ t, text, images, small, children }: Props) {
                         : 'aspect-[1/1.12] w-full rounded-[14px]'
                     }
                     key={i}
-                    src={`/img/${x}.webp`}
+                    src={img(x)}
                     alt=""
                   />
                 ))}

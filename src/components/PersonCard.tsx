@@ -1,16 +1,10 @@
-import { A } from '../lib/links';
+import { A, img } from '../lib/links';
 import { type Person } from '../types';
 export function PersonCard({ m }: { m: Person }) {
   return (
     <div className="card">
       <img
-        src={
-          m[2]
-            ? m[2].includes('.')
-              ? `/img/${m[2]}`
-              : `/img/${m[2]}.webp`
-            : `/img/p_${m[3]}.webp`
-        }
+        src={m[2] ? img(m[2]) : img(`p_${m[3]}`)}
         alt={m[2] ? m[0] : 'Placeholder for the photo of ' + m[0]}
         loading="lazy"
       />

@@ -1,9 +1,10 @@
 import { Fragment, type ReactNode } from 'react';
+import { img } from '../lib/links';
 /** Small pieces used inside blog articles. */
 export function Photo({ image: k, alt: a, caption: c }: { image: string; alt: string; caption: ReactNode }) {
   return (
     <figure className="ph1 mx-0 my-7">
-      <img className="bg-cream w-full rounded-[24px]" src={`/img/${k}.webp`} alt={a} loading="lazy" />
+      <img className="bg-cream w-full rounded-[24px]" src={img(k)} alt={a} loading="lazy" />
       <figcaption className="text-f4 text-mut mt-3 leading-[1.5]">{c}</figcaption>
     </figure>
   );

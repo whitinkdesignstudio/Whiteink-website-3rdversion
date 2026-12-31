@@ -1,4 +1,4 @@
-import { A } from '../lib/links';
+import { A, img } from '../lib/links';
 
 const iconClass = 'text-gt mt-0.5 h-4 w-4 shrink-0';
 
@@ -10,7 +10,7 @@ export function Footer() {
           <img
             className="mb-4 w-24 phone:mb-1.5 phone:w-16"
             loading="lazy"
-            src="/img/logo.webp"
+            src={img('logo')}
             alt="White Ink"
           />
           <p className="mut" style={{ maxWidth: '32ch' }}>

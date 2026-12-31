@@ -2,7 +2,7 @@ import { ContactForm } from '../components/ContactForm';
 import { Heading } from '../components/Heading';
 import { Page } from '../components/Page';
 import { SwipeRow } from '../components/SwipeRow';
-import { A } from '../lib/links';
+import { A, img } from '../lib/links';
 
 export function Contact() {
   return (
@@ -26,7 +26,7 @@ export function Contact() {
               <img
                 className="aspect-[auto] h-full w-full object-cover object-[top]"
                 loading="lazy"
-                src="/img/contact_forum.png"
+                src={img('contact_forum.png')}
                 alt="Forum Shah"
               />
             </div>
@@ -34,7 +34,7 @@ export function Contact() {
               <img
                 className="aspect-[auto] h-full w-full object-cover object-[top]"
                 loading="lazy"
-                src="/img/contact_sarthak.png"
+                src={img('contact_sarthak.png')}
                 alt="Sarthak Shah"
               />
               <div className="flex flex-col justify-center gap-1.5 px-4 py-4 text-right">

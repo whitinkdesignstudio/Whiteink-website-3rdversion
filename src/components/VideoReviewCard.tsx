@@ -1,4 +1,4 @@
-import { A } from '../lib/links';
+import { A, img } from '../lib/links';
 import { type VideoReview } from '../types';
 export function VideoReviewCard({ r }: { r: VideoReview }) {
   return (
@@ -9,7 +9,7 @@ export function VideoReviewCard({ r }: { r: VideoReview }) {
     >
       <img
         className="h-32 w-32 flex-none rounded-[14px] object-cover phone:h-26 phone:w-26"
-        src={`/img/${r[0]}.webp`}
+        src={img(r[0])}
         alt={r[1]}
         loading="lazy"
       />

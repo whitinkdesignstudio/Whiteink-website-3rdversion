@@ -1,7 +1,7 @@
 import { useRef, useState } from 'react';
 import { RING } from '../data/site';
 import { useOnScroll, usePhone } from '../lib/hooks';
-import { A, clientPath } from '../lib/links';
+import { A, clientPath, img } from '../lib/links';
 import { Heading } from './Heading';
 import { SwipeBar } from './SwipeRow';
 
@@ -61,15 +61,18 @@ export function WebsiteRing({ t }: { t: string }) {
                   <img
                     className="h-full w-full rounded-[10px] object-cover object-[left_top]"
                     loading="lazy"
-                    src={`/img/${image}.webp`}
+                    src={img(image)}
                     alt={`${name} website`}
                   />
                 </A>
               </figure>,
               <figure
                 key={name + ' back'}
-                className="phone:after:text-f3 phone:after:font-display absolute inset-0 m-0 rounded-[18px] p-2.5 [box-shadow:0_0_0_1px_var(--color-line),0_40px_60px_-30px_#8b6a1f66] [backface-visibility:hidden] [background:var(--color-soft)_url(/img/i_w0.webp)_center/28%_no-repeat] phone:relative phone:inset-auto phone:mb-6 phone:hidden phone:aspect-[16/10] phone:[flex:0_0_72vw] phone:snap-start phone:p-1.5 phone:[box-shadow:0_0_0_1px_var(--color-line)] phone:after:absolute phone:after:top-[calc(100%_+_8px)] phone:after:left-1 phone:after:leading-none phone:after:font-medium phone:after:content-[attr(data-t)]"
-                style={{ transform: `rotateY(${i * 60 + 180}deg) ${pull}` }}
+                className="phone:after:text-f3 phone:after:font-display bg-soft absolute inset-0 m-0 rounded-[18px] bg-[length:28%] bg-center bg-no-repeat p-2.5 [box-shadow:0_0_0_1px_var(--color-line),0_40px_60px_-30px_#8b6a1f66] [backface-visibility:hidden] phone:relative phone:inset-auto phone:mb-6 phone:hidden phone:aspect-[16/10] phone:[flex:0_0_72vw] phone:snap-start phone:p-1.5 phone:[box-shadow:0_0_0_1px_var(--color-line)] phone:after:absolute phone:after:top-[calc(100%_+_8px)] phone:after:left-1 phone:after:leading-none phone:after:font-medium phone:after:content-[attr(data-t)]"
+                style={{
+                  transform: `rotateY(${i * 60 + 180}deg) ${pull}`,
+                  backgroundImage: `url(${img('i_w0')})`,
+                }}
               />,
             ])}
           </div>

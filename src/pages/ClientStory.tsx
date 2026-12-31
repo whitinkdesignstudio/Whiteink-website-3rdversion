@@ -9,7 +9,7 @@ import { ReelCard } from '../components/ReelCard';
 import { SwipeRow } from '../components/SwipeRow';
 import { CLIENTS, KIND } from '../data/clients';
 import { CI, REELS } from '../data/site';
-import { A, clientPath, servicePath } from '../lib/links';
+import { A, clientPath, img, servicePath } from '../lib/links';
 import { gild } from '../lib/text';
 import { type Client } from '../types';
 import { NotFound } from './NotFound';
@@ -176,7 +176,7 @@ function Story({ c }: { c: Client }) {
                   }
                 >
                   {got[j] ? (
-                    <img src={`/img/${got[j]}.webp`} alt={`${s[0]} for ${c.n}`} loading="lazy" />
+                    <img src={img(got[j])} alt={`${s[0]} for ${c.n}`} loading="lazy" />
                   ) : got.findIndex((x) => !x) == j ? (
                     <BrandLogo client={c} />
                   ) : (
@@ -250,7 +250,7 @@ function Story({ c }: { c: Client }) {
             {CI[nx.id][0] ? (
               <img
                 className="nim h-44 w-full phone:h-37.5"
-                src={`/img/${CI[nx.id][0]}.webp`}
+                src={img(CI[nx.id][0])}
                 alt=""
                 loading="lazy"
               />

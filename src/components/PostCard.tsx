@@ -1,5 +1,5 @@
 import { postThumb } from '../data/blog';
-import { A, postPath } from '../lib/links';
+import { A, img, postPath } from '../lib/links';
 import { type Post } from '../types';
 export function PostCard({ p, hidden }: { p: Post; hidden?: boolean }) {
   return (
@@ -10,7 +10,7 @@ export function PostCard({ p, hidden }: { p: Post; hidden?: boolean }) {
     >
       <img
         className="h-24 w-38 flex-none rounded-[14px] object-cover object-center phone:h-20 phone:w-30"
-        src={`/img/${postThumb(p)}.webp`}
+        src={img(postThumb(p))}
         alt={p.alt}
         loading="lazy"
       />

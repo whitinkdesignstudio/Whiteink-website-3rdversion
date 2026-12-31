@@ -1,14 +1,14 @@
 import { SV } from '../data/site';
-import { A, servicePath } from '../lib/links';
+import { A, asset, servicePath } from '../lib/links';
 import { Heading } from './Heading';
 
 const GROUP_ICON: Record<string, string> = {
-  Brand: '/img/icon_brand.webp',
-  'Digital marketing': '/img/icon_digital.webp',
-  'Design and print': '/img/icon_design.webp',
-  Technology: '/img/icon_tech.webp',
-  Production: '/img/icon_prod.webp',
-  Events: '/img/icon_events.webp',
+  Brand: asset('/img/icon_brand.webp'),
+  'Digital marketing': asset('/img/icon_digital.webp'),
+  'Design and print': asset('/img/icon_design.webp'),
+  Technology: asset('/img/icon_tech.webp'),
+  Production: asset('/img/icon_prod.webp'),
+  Events: asset('/img/icon_events.webp'),
 };
 
 const SERVICE_DESC: Record<string, string> = {
@@ -49,7 +49,7 @@ export function ServiceStack() {
 
       <div className="grid grid-cols-3 gap-x-7 gap-y-12 pt-8 max-[980px]:grid-cols-2 phone:grid-cols-1 phone:gap-y-10">
         {SV.map(([id, name, group]) => {
-          const iconSrc = GROUP_ICON[group] ?? '/img/icon_brand.webp';
+          const iconSrc = GROUP_ICON[group] ?? asset('/img/icon_brand.webp');
           const desc = SERVICE_DESC[id] ?? `Specialised ${group.toLowerCase()} service by White Ink.`;
 
           return (

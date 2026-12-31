@@ -12,7 +12,7 @@ import { CLIENTS } from '../data/clients';
 import { POSTS } from '../data/posts';
 import { SERVICES } from '../data/services';
 import { CI, KW, REELS, SI } from '../data/site';
-import { A, clientPath, servicePath } from '../lib/links';
+import { A, clientPath, img, servicePath } from '../lib/links';
 import { NotFound } from './NotFound';
 /** Reels to show on some service pages. The numbers are places in REELS, from 0. */
 const BEST_REELS: Record<string, number[]> = {
@@ -137,7 +137,7 @@ export function ServicePage() {
               <div key={i}>
                 <span className="grid h-37.5 place-items-center overflow-hidden rounded-[18px] bg-[color-mix(in_srgb,var(--k,#b8962e)_12%,#fff)] phone:h-35">
                   <img
-                    src={`/img/${im[i % im.length]}.webp`}
+                    src={img(im[i % im.length])}
                     alt={`${c[0]}, ${s.n} by White Ink`}
                     loading="lazy"
                   />
@@ -201,7 +201,7 @@ export function ServicePage() {
                       {b.logo ? (
                         <img
                           className="h-24 w-full scale-115 object-contain"
-                          src={`/img/lg_${b.logo}.webp`}
+                          src={img(`lg_${b.logo}`)}
                           alt={b.name}
                           loading="lazy"
                         />
@@ -253,7 +253,7 @@ export function ServicePage() {
                       {k[0] ? (
                         <img
                           className="h-full w-full"
-                          src={`/img/${k[0]}.webp`}
+                          src={img(k[0])}
                           alt={`${c.n}, work by White Ink`}
                           loading="lazy"
                         />

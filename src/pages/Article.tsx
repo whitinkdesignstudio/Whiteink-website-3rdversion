@@ -8,7 +8,7 @@ import { SwipeRow } from '../components/SwipeRow';
 import { postImage } from '../data/blog';
 import { POSTS } from '../data/posts';
 import { SV } from '../data/site';
-import { A, JumpLink, servicePath } from '../lib/links';
+import { A, JumpLink, img, servicePath } from '../lib/links';
 import { Gold, gild } from '../lib/text';
 import { NotFound } from './NotFound';
 /** One heading of the article. On a phone it folds, so the page stays short. */
@@ -77,7 +77,7 @@ export function Article() {
         <img
           loading="lazy"
           className="mx-0 mt-5 mb-7.5 aspect-[auto] h-80 max-h-80 w-full rounded-[22px] object-cover object-[50%_25%] phone:h-47.5"
-          src={`/img/${postImage(p)}.webp`}
+          src={img(postImage(p))}
           alt={p.alt}
         />
         <div className="grid grid-cols-[minmax(0,270px)_minmax(0,780px)] justify-center gap-12 max-[1000px]:grid-cols-[minmax(0,780px)]">

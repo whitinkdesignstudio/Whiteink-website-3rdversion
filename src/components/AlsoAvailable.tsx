@@ -1,11 +1,11 @@
-import { A } from '../lib/links';
+import { A, asset } from '../lib/links';
 import { Heading } from './Heading';
 
 const PLATFORMS = [
-  { name: 'Behance', href: 'https://www.behance.net', icon: '/img/plat_behance.svg' },
-  { name: 'Fiverr', href: 'https://www.fiverr.com', icon: '/img/plat_fiverr.svg' },
-  { name: 'Upwork', href: 'https://www.upwork.com', icon: '/img/plat_upwork.svg' },
-  { name: 'Justdial', href: 'https://www.justdial.com', icon: '/img/plat_justdial.ico' },
+  { name: 'Behance', href: 'https://www.behance.net', icon: asset('/img/plat_behance.svg') },
+  { name: 'Fiverr', href: 'https://www.fiverr.com', icon: asset('/img/plat_fiverr.svg') },
+  { name: 'Upwork', href: 'https://www.upwork.com', icon: asset('/img/plat_upwork.svg') },
+  { name: 'Justdial', href: 'https://www.justdial.com', icon: asset('/img/plat_justdial.ico') },
 ];
 
 /** Compact, vertically centered "Also available on" bar placed below the FAQ section. */

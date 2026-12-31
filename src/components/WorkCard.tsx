@@ -1,4 +1,4 @@
-import { A } from '../lib/links';
+import { A, img } from '../lib/links';
 import { type WorkItem } from '../types';
 /** One picture on the Work page. An empty place shows "Coming soon". */
 export function WorkCard({ item }: { item: WorkItem }) {
@@ -9,7 +9,7 @@ export function WorkCard({ item }: { item: WorkItem }) {
       <span className="im bg-soft block overflow-hidden">
         <img
           className="h-full w-full"
-          src={`/img/${image || 'i_' + placeholder}.webp`}
+          src={img(image || 'i_' + placeholder)}
           alt={image ? title : ''}
           loading="lazy"
         />

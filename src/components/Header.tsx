@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { A, cleanPath } from '../lib/links';
+import { A, cleanPath, img } from '../lib/links';
 import { useLocation } from 'react-router-dom';
 const NAV = [
   ['/services', 'Services'],
@@ -20,7 +20,7 @@ export function Header() {
   return (
     <header>
       <A href="/" aria-label="White Ink home">
-        <img className="h-12.5 w-auto phone:h-11" src="/img/logo.webp" alt="White Ink" />
+        <img className="h-12.5 w-auto phone:h-11" src={img('logo')} alt="White Ink" />
       </A>
       <nav id="nav" className={open ? 'open' : undefined}>
         {NAV.map(([to, name]) => (

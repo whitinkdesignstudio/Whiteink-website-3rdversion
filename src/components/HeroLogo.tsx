@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react';
+import { img } from '../lib/links';
 
 /** The gold W and drop in 3D. The still picture stays until the 3D logo is ready. */
 export function HeroLogo() {
@@ -25,7 +26,7 @@ export function HeroLogo() {
     >
       <img
         className="absolute inset-0 h-full w-full object-contain group-data-ready:hidden"
-        src="/img/hero.webp"
+        src={img('hero')}
         alt="The White Ink W and drop logo in gold"
       />
       <div ref={spot} />

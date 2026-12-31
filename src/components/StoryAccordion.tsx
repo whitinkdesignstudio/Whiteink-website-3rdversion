@@ -1,6 +1,6 @@
 import { type CSSProperties, useEffect, useRef, useState } from 'react';
 import { STACK } from '../data/site';
-import { A, clientPath, prefersCalm } from '../lib/links';
+import { A, clientPath, img, prefersCalm } from '../lib/links';
 import { SwipeBar } from './SwipeRow';
 
 /** Eight brands interactive horizontal accordion. Hovering or focusing expands a card. */
@@ -23,7 +23,7 @@ export function StoryAccordion() {
         {STACK.map(([id, name, logo, colour, image], i) => {
           const isOpen = i === open;
           const num = String(i + 1).padStart(2, '0');
-          const imgSrc = image.includes('.') ? `/img/${image}` : `/img/${image}.webp`;
+          const imgSrc = img(image);
 
           return (
             <A
@@ -58,7 +58,7 @@ export function StoryAccordion() {
                 <div className="flex flex-1 items-center justify-center overflow-hidden">
                   {logo ? (
                     <img
-                      src={`/img/lg_${logo}.webp`}
+                      src={img(`lg_${logo}`)}
                       alt={`${name} logo`}
                       className="h-12 w-[170px] max-w-none -rotate-90 object-contain"
                       loading="lazy"

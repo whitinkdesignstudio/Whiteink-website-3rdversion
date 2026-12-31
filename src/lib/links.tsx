@@ -5,6 +5,17 @@ export const servicePath = (id: string) => `/services/${id}`;
 export const clientPath = (id: string) => `/clients/${id}`;
 export const postPath = (id: string) => `/blog/${id}`;
 
+const BASE_URL = import.meta.env.BASE_URL.endsWith('/')
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
+
+/** Prefix a public/ asset path with Vite's BASE_URL so subpath deployments resolve correctly. */
+export const asset = (path: string) => `${BASE_URL}${path.replace(/^\/+/, '')}`;
+
+/** Build a public/img/ URL, appending .webp when no file extension is present. */
+export const img = (name: string) =>
+  asset(/\.[a-z0-9]{2,5}$/i.test(name) ? `img/${name}` : `img/${name}.webp`);
+
 /** '/contact/' and '/contact' are the same page. */
 export const cleanPath = (p: string) => p.replace(/(.)\/+$/, '$1');
 
