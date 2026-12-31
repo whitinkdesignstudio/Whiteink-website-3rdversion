@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { SERVICES } from '../data/services';
-import { GROUPS, SI } from '../data/site';
+import { GROUPS } from '../data/site';
 import { A, img, prefersCalm, servicePath } from '../lib/links';
 import { Heading } from './Heading';
 
@@ -44,17 +44,42 @@ function matchServiceId(label: string, fallbackId: string): string {
   return fallbackId;
 }
 
+const SUB_IMAGE_OVERRIDE: Record<string, string> = {
+  'Logo design': 'koris_logo_design.png',
+  'Logo redesign': 'koris_logo_redesign.png',
+  'Brand naming': 'koris_brand_naming.png',
+  'Tagline writing': 'koris_tagline_writing.png',
+  'Brand strategy': 'koris_brand_strategy.png',
+  'Brand book': 'koris_brand_book.png',
+  'Brand guidelines': 'koris_brand_guidelines.png',
+  Rebranding: 'koris_rebranding.png',
+  'Visiting cards': 'koris_visiting_cards.png',
+  'Letterheads and stationery': 'koris_stationery.png',
+  'Brand story': 'koris_brand_story.png',
+  'Company profile': 'koris_company_profile.png',
+  'Pitch deck design': 'koris_pitch_deck.png',
+};
+
+const slugify = (s: string) =>
+  s
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '');
+
 const CATEGORIES = GROUPS.map((g, idx) => {
   const rawItems = g.l.split('|');
   const items = rawItems.map((name, itemIdx) => {
     const matchedId = matchServiceId(name, g.a);
+    const slug = slugify(name);
+    const fallbackSvc100 =
+      slug === 'website-migration' ? 'svc100_custom-coded-websites.webp' : `svc100_${slug}.webp`;
     return {
       id: `${g.id}-${itemIdx}`,
       name,
       group: g.t,
       serviceId: matchedId,
       tagline: SERVICE_TAGLINE[matchedId] ?? g.s,
-      image: SI[matchedId]?.split(' ')[0] ?? SI[g.a]?.split(' ')[0] ?? 'i_w0',
+      image: SUB_IMAGE_OVERRIDE[name] ?? fallbackSvc100,
     };
   });
   return {
@@ -133,9 +158,6 @@ export function ServiceStack() {
             {/* Selected Service Spotlight */}
             <div className="border-line relative grid grid-cols-1 items-center gap-4 overflow-hidden rounded-[18px] border bg-[linear-gradient(120deg,var(--color-soft)_0%,#fff_60%,var(--color-cream)_100%)] p-4 sm:grid-cols-[1.15fr_1fr] lg:col-span-7 lg:p-5">
               <div className="relative z-[1] flex flex-col items-start gap-2">
-                <span className="bg-white text-gt border-line inline-block rounded-full border px-2.5 py-0.5 text-[11px] font-bold tracking-wider uppercase">
-                  {selectedItem.group}
-                </span>
                 <h3 className="font-display text-ink m-0 text-2xl leading-tight font-medium sm:text-[28px]">
                   {selectedItem.name}
                 </h3>
