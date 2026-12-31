@@ -6,6 +6,51 @@ import { SwipeRow } from '../components/SwipeRow';
 import { CL } from '../data/site';
 import { A, clientPath } from '../lib/links';
 
+const LOGO_SCALE: Record<string, number> = {
+  'Dr-Harshil-shah': 1.23,
+  airvionengineers: 1.27,
+  astha: 1.26,
+  bright: 1.25,
+  celvion: 1.28,
+  devikrupakidswear: 1.26,
+  dishant: 1.26,
+  dravyaveda: 1.26,
+  felkeremedies: 1.26,
+  floson: 1.26,
+  genzatri: 1.25,
+  gplusevents: 1.1,
+  guttoogood: 1.28,
+  happy: 1.25,
+  hcct: 1.14,
+  hevert: 1.25,
+  ivotic: 1.25,
+  jainam: 1.26,
+  koreeximacademy: 1.25,
+  kothari: 1.28,
+  learnandturn: 1.11,
+  mandapethnics: 1.25,
+  misajewels: 1.25,
+  'mystery-mentor': 1.15,
+  niddan: 1.25,
+  orangeidea: 1.26,
+  pmaurajewels: 1.25,
+  pushpam: 1.14,
+  'reckeweg-india': 1.26,
+  samyak: 1.25,
+  sealwellpackaging: 1.26,
+  setucdc: 1.26,
+  sngecoindia: 1.26,
+  'special-homeopathy': 1.25,
+  sriyaajewel: 1.28,
+  thekadi: 1.25,
+  vaama: 1.25,
+  vioniq: 1.25,
+  wandfragrance: 1.11,
+  wellscience: 1.25,
+  womanhood: 1.26,
+  zydus: 1.26,
+};
+
 export function Clients() {
   return (
     <Page view="clients">
@@ -32,30 +77,45 @@ export function Clients() {
         ]}
       />
       <ClientFinder />
-      <section className="band cream">
+      <section className="band bg-white">
         <Heading as="h2" className="mb" t="The brands *we ink for*" />
         <SwipeRow
-          className="phone:-mx-gutter phone:px-gutter grid grid-cols-9 gap-x-3.5 gap-y-1.5 max-[1100px]:grid-cols-6 phone:[scrollbar-width:none] phone:[grid-auto-columns:28vw] phone:[grid-auto-flow:column] phone:grid-cols-none phone:grid-rows-[repeat(5,64px)] phone:overflow-x-auto"
+          className="phone:-mx-gutter phone:px-gutter grid grid-cols-6 gap-3.5 max-[1100px]:grid-cols-4 phone:[scrollbar-width:none] phone:[grid-auto-columns:36vw] phone:[grid-auto-flow:column] phone:grid-cols-none phone:grid-rows-[repeat(4,76px)] phone:gap-2.5 phone:overflow-x-auto"
           id="allc"
         >
           {CL.flatMap((c) => c[2].split('|')).map((x, i) => {
             const [a, b, u] = x.split(':');
             return (
               <A
-                className="grid h-18 place-items-center hover:[transform:scale(1.12)] phone:h-16"
+                className="group bg-line relative flex h-22 items-center justify-center overflow-hidden rounded-[16px] p-[1.5px] transition-shadow duration-300 hover:shadow-[0_14px_30px_-16px_rgba(184,150,46,0.55)] phone:h-18"
                 key={i}
                 href={clientPath(u)}
               >
-                {b ? (
-                  <img
-                    className="h-18 w-full object-contain phone:h-16"
-                    src={`/img/lg_${b}.webp`}
-                    alt={a}
-                    loading="lazy"
-                  />
-                ) : (
-                  <b className="wm place-items-center text-center">{a}</b>
-                )}
+                {/* Animated rotating golden border line on hover */}
+                <span
+                  aria-hidden="true"
+                  className="pointer-events-none absolute -inset-[60%] opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-hover:animate-[spin_2.2s_linear_infinite]"
+                  style={{
+                    background:
+                      'conic-gradient(from 0deg, transparent 0deg, transparent 210deg, #b8962e 280deg, #f3da8b 325deg, #b8962e 360deg)',
+                  }}
+                />
+                {/* Inner white card */}
+                <span className="relative z-[1] flex h-full w-full items-center justify-center overflow-hidden rounded-[14.5px] bg-white px-2 py-1.5">
+                  {b ? (
+                    <img
+                      style={{ '--s': LOGO_SCALE[b] ?? 1.22 } as React.CSSProperties}
+                      className="h-16 w-full scale-[var(--s)] object-contain opacity-75 grayscale transition-all duration-300 group-hover:scale-[calc(var(--s)+0.08)] group-hover:opacity-100 group-hover:grayscale-0 phone:h-12"
+                      src={`/img/lg_${b}.webp`}
+                      alt={a}
+                      loading="lazy"
+                    />
+                  ) : (
+                    <b className="wm place-items-center text-center opacity-70 grayscale transition-all duration-300 group-hover:opacity-100 group-hover:grayscale-0">
+                      {a}
+                    </b>
+                  )}
+                </span>
               </A>
             );
           })}

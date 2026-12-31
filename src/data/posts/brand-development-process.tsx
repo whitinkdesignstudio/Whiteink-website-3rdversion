@@ -3,6 +3,7 @@ import { type Post } from '../../types';
 export const post: Post = {
   id: 'brand-development-process',
   c: 'brand',
+  im: 'blog_brand',
   grp: 'Branding and design',
   sv: ['brand-development', 'brand-marketing'],
   trend: 0,

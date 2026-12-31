@@ -2,7 +2,7 @@ import { DataTable, Photo } from '../../components/ArticleParts';
 import { type Post } from '../../types';
 export const post: Post = {
   id: 'shopify-developer-in-ahmedabad-guide',
-  im: 's_felke',
+  im: 'blog_shop',
   c: 'shop',
   grp: 'Websites and technology',
   sv: ['shopify-store-design'],

@@ -2,7 +2,7 @@ import { DataTable, Photo } from '../../components/ArticleParts';
 import { type Post } from '../../types';
 export const post: Post = {
   id: 'quick-commerce-and-marketplace-guide',
-  im: 'c_unfold',
+  im: 'blog_qc',
   c: 'qc',
   grp: 'D2C and commerce',
   sv: ['quick-commerce-marketing', 'd2c-marketing'],

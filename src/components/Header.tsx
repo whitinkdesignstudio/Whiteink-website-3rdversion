@@ -6,10 +6,8 @@ const NAV = [
   ['/work', 'Work'],
   ['/services/performance-marketing', 'Performance'],
   ['/services/d2c-marketing', 'D2C'],
+  ['/services/seo', 'SEO'],
   ['/clients', 'Clients'],
-  ['/reviews', 'Reviews'],
-  ['/about', 'About'],
-  ['/blog', 'Blog'],
   ['/contact', 'Contact'],
 ];
 

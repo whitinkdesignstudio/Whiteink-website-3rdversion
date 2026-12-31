@@ -2,7 +2,7 @@ import { DataTable, Photo } from '../../components/ArticleParts';
 import { type Post } from '../../types';
 export const post: Post = {
   id: 'app-portal-and-crm-development-guide',
-  im: 'w_gplus',
+  im: 'blog_app',
   c: 'app',
   grp: 'Websites and technology',
   sv: ['app-development', 'ui-ux-design', 'custom-portal-development', 'crm-development'],

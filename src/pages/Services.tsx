@@ -1,8 +1,8 @@
 import { Banner } from '../components/Banner';
 import { Heading } from '../components/Heading';
 import { Page } from '../components/Page';
-import { SwipeRow } from '../components/SwipeRow';
-import { GROUPS, SI, SV } from '../data/site';
+import { ServiceStack } from '../components/ServiceStack';
+import { GROUPS } from '../data/site';
 import { A, servicePath } from '../lib/links';
 
 export function Services() {
@@ -32,36 +32,7 @@ export function Services() {
           </A>
         </div>
       </Banner>
-      <section className="band">
-        <Heading as="h2" className="mb" t="27 services, *one team*" />
-        <SwipeRow
-          className="svi grid grid-cols-7 gap-3 rounded-[0] bg-transparent bg-none max-[1100px]:grid-cols-4 phone:grid phone:[grid-auto-columns:44vw] phone:[grid-auto-flow:column] phone:grid-cols-none phone:grid-rows-[repeat(3,96px)] phone:gap-2.5"
-          id="svi"
-          aria-label="Service pages"
-        >
-          {SV.map(([id, name]) => (
-            <A
-              className="relative block overflow-hidden rounded-[16px] border-0 p-0 font-medium after:absolute after:inset-0 after:content-[''] after:[background:linear-gradient(#1b120426_20%,#1b1204e6)] hover:relative hover:overflow-hidden hover:rounded-[16px] hover:border-0 hover:p-0 phone:hover:h-24"
-              key={id}
-              href={servicePath(id)}
-            >
-              <img
-                className="absolute inset-0 h-full w-full object-cover opacity-[0.92]"
-                src={`/img/${SI[id].split(' ')[0]}.webp`}
-                alt=""
-                loading="lazy"
-              />
-              <b className="absolute right-2.5 bottom-2.5 left-3.5 z-[1]">{name}</b>
-            </A>
-          ))}
-          <A
-            className="go relative block overflow-hidden rounded-[16px] border-0 p-0 font-medium after:absolute after:inset-0 after:content-[''] after:[background:linear-gradient(#1b120426_20%,#1b1204e6)] hover:relative hover:overflow-hidden hover:rounded-[16px] hover:border-0 hover:p-0 phone:hover:h-24"
-            href="/contact"
-          >
-            <b className="absolute right-2.5 bottom-2.5 left-3.5 z-[1]">Not sure? Ask us</b>
-          </A>
-        </SwipeRow>
-      </section>
+      <ServiceStack />
       <section className="band cream" id="more">
         <Heading as="h2" className="mb" t="100+ things *under one roof*" />
         <div

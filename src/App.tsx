@@ -11,7 +11,6 @@ import { Contact } from './pages/Contact';
 import { Home } from './pages/Home';
 import { NotFound } from './pages/NotFound';
 import { Policy } from './pages/Policy';
-import { Reviews } from './pages/Reviews';
 import { ServicePage } from './pages/ServicePage';
 import { Services } from './pages/Services';
 import { Work } from './pages/Work';
@@ -53,7 +52,7 @@ export function App() {
           <Route path="/services" element={<Services />} />
           <Route path="/services/:id" element={<ServicePage />} />
           <Route path="/work" element={<Work />} />
-          <Route path="/reviews" element={<Reviews />} />
+          <Route path="/reviews" element={<Work />} />
           <Route path="/clients" element={<Clients />} />
           <Route path="/clients/:id" element={<ClientStory />} />
           <Route path="/about" element={<About />} />

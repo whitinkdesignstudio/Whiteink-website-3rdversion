@@ -2,7 +2,7 @@ import { DataTable } from '../../components/ArticleParts';
 import { type Post } from '../../types';
 export const post: Post = {
   id: 'video-production-reels-podcast-ai-ads-guide',
-  im: 'v_jainam',
+  im: 'blog_video',
   c: 'video',
   grp: 'Shoots and films',
   sv: ['video-production', 'ai-video-ads', 'podcast-shoot'],

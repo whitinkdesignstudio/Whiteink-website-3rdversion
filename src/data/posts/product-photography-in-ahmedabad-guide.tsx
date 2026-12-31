@@ -2,7 +2,7 @@ import { DataTable, Photo } from '../../components/ArticleParts';
 import { type Post } from '../../types';
 export const post: Post = {
   id: 'product-photography-in-ahmedabad-guide',
-  im: 'c_pmaura4',
+  im: 'blog_photo',
   c: 'photo',
   grp: 'Shoots and films',
   sv: ['product-photography', 'photoshoot'],

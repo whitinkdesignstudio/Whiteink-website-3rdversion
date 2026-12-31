@@ -2,7 +2,7 @@ import { DataTable } from '../../components/ArticleParts';
 import { type Post } from '../../types';
 export const post: Post = {
   id: 'logo-design-company-in-ahmedabad',
-  im: 'c_vaama_logo',
+  im: 'blog_logo',
   c: 'logo',
   grp: 'Branding and design',
   sv: ['logo-design', 'brand-marketing'],

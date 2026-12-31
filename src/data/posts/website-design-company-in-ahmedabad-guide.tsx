@@ -3,6 +3,7 @@ import { type Post } from '../../types';
 export const post: Post = {
   id: 'website-design-company-in-ahmedabad-guide',
   c: 'web',
+  im: 'blog_web',
   grp: 'Websites and technology',
   sv: ['website-design', 'ui-ux-design'],
   trend: 0,

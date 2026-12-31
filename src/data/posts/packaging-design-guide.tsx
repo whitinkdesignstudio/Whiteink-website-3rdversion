@@ -2,7 +2,7 @@ import { DataTable, Photo } from '../../components/ArticleParts';
 import { type Post } from '../../types';
 export const post: Post = {
   id: 'packaging-design-guide',
-  im: 'c_vioniq2',
+  im: 'blog_pack',
   c: 'pack',
   grp: 'Branding and design',
   sv: ['packaging-design', 'stationery-design', 'printing-services'],

@@ -2,7 +2,7 @@ import { DataTable, Photo } from '../../components/ArticleParts';
 import { type Post } from '../../types';
 export const post: Post = {
   id: 'event-marketing-garba-and-exhibition-guide',
-  im: 'v_genz3',
+  im: 'blog_event',
   c: 'event',
   grp: 'Events',
   sv: ['event-management'],

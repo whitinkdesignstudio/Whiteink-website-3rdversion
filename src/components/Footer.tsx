@@ -92,9 +92,6 @@ export function Footer() {
               <A href="/clients">Clients</A>
             </li>
             <li>
-              <A href="/reviews">Reviews</A>
-            </li>
-            <li>
               <A href="/about">About</A>
             </li>
             <li>

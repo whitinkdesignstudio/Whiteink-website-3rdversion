@@ -47,8 +47,7 @@ function Story({ c }: { c: Client }) {
   const i = CLIENTS.indexOf(c),
     nx = CLIENTS[(i + 1) % CLIENTS.length],
     rl = REELS.filter((r) => r[3] == c.id),
-    pics = c.im || [],
-    one = pics.length == 1;
+    pics = c.im || [];
   const pool: string[] = [...pics.map((x) => x[0]), ...rl.map((r) => r[0])],
     used = new Set<string>(),
     pick = (id: string) => {
@@ -68,12 +67,6 @@ function Story({ c }: { c: Client }) {
     }
   });
 
-  const Figure = ({ x }: { x: [string, string] }) => (
-    <figure>
-      <img src={`/img/${x[0]}.webp`} alt={`${x[1]}, ${c.n}`} loading="lazy" />
-      <figcaption>{x[1]}</figcaption>
-    </figure>
-  );
   const steps = (
     <>
       <SwipeRow as="ol" className="path max-[1100px]:[grid-auto-flow:row] max-[1100px]:grid-cols-3">
@@ -170,27 +163,6 @@ function Story({ c }: { c: Client }) {
             </SwipeRow>
           </section>
         ) : null}
-        {pics.length > 1 ? (
-          <section className="band">
-            <Heading as="h2" className="mb" t="The work, *up close*" />
-            <SwipeRow className={`gal n${Math.min(pics.length, 6)}`}>
-              {pics.map((x, i) => (
-                <Figure key={i} x={x} />
-              ))}
-            </SwipeRow>
-          </section>
-        ) : null}
-        <section className={one ? 'band cs3 one' : 'band cs3'}>
-          <Heading as="h2" className="mb" t="How the *work happened*" />
-          {one ? (
-            <div className="grid grid-cols-[0.8fr_1.2fr] items-start gap-6.5 phone:block">
-              <Figure x={pics[0]} />
-              <div>{steps}</div>
-            </div>
-          ) : (
-            steps
-          )}
-        </section>
         <section className="band cream">
           <Heading as="h2" className="mb" t={`What we did for *${c.n}*`} />
           <SwipeRow className="imc grid-cols-[repeat(auto-fit,minmax(170px,1fr))]">
@@ -223,6 +195,37 @@ function Story({ c }: { c: Client }) {
               </A>
             ))}
           </SwipeRow>
+        </section>
+
+        <section className="band cs3">
+          <Heading as="h2" className="mb" t="How the *work happened*" />
+          {steps}
+        </section>
+
+        <section className="band">
+          <Heading as="h2" className="mb" t="Our *success story*" />
+          <div className="grid grid-cols-[1.2fr_1fr] gap-8 max-[900px]:grid-cols-1 max-[900px]:gap-5">
+            <div className="border-line rounded-[22px] border bg-[var(--kb)] p-7 phone:p-5">
+              <p className="font-display text-ink text-2xl leading-snug font-medium">
+                {/[.?!]$/.test(c.h) ? c.h : c.h + '.'}
+              </p>
+              <p className="text-mut mt-3.5 text-base leading-relaxed">
+                <Cut text={c.p} />
+              </p>
+            </div>
+            <div className="border-line flex flex-col justify-between gap-4 rounded-[22px] border bg-white p-7 phone:p-5">
+              <ul className="space-y-3">
+                {c.sv.map((s, j) => (
+                  <li key={j} className="border-line border-b pb-2.5 last:border-b-0 last:pb-0">
+                    <span className="text-gt block text-xs font-bold tracking-wider uppercase">
+                      {s[0]}
+                    </span>
+                    <span className="text-ink mt-0.5 block text-sm leading-snug">{s[1]}.</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
         </section>
         {c.q ? (
           <section className="st1 px-gutter py-[clamp(36px,3.8vw,56px)] text-center text-white">

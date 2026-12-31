@@ -27,14 +27,89 @@ const BEST_REELS: Record<string, number[]> = {
   'podcast-shoot': [10, 17, 18, 5, 21],
 };
 
+const D2C_BRANDS: { id?: string; name: string; logo?: string; note: string; colour: string }[] = [
+  {
+    id: 'devikrupa-kidswear',
+    name: 'Devikrupa Kidswear',
+    logo: 'devikrupakidswear',
+    note: 'Festive & kids ethnic wear store and ads',
+    colour: '#c2417c',
+  },
+  {
+    id: 'dr-reckeweg-india',
+    name: 'Dr. Reckeweg India',
+    logo: 'reckeweg-india',
+    note: 'D2C homeopathy marketing & marketplaces',
+    colour: '#c8161d',
+  },
+  {
+    name: 'Tresora',
+    note: 'D2C brand positioning & performance',
+    colour: '#8a6410',
+  },
+  {
+    id: 'mandap-ethnics',
+    name: 'Mandap Ethnics',
+    logo: 'mandapethnics',
+    note: 'Ethnic wear store & wedding season ads',
+    colour: '#a8582c',
+  },
+  {
+    id: 'dishant-ayurvedic',
+    name: 'Dishant Ayurvedic',
+    logo: 'dishant',
+    note: 'Ayurvedic packaging, reels & D2C growth',
+    colour: '#5a7d1a',
+  },
+  {
+    id: 'hevert-india',
+    name: 'Hevert India',
+    logo: 'hevert',
+    note: 'Two Shopify stores & brand relaunch',
+    colour: '#1c5fa8',
+  },
+  {
+    id: 'misa-jewels',
+    name: 'Mesha / MISA Jewels',
+    logo: 'misajewels',
+    note: 'Shopify store, reels & Meta ads',
+    colour: '#9c6b2f',
+  },
+  {
+    id: 'pm-aura-jewels',
+    name: 'PM Aura Jewels',
+    logo: 'pmaurajewels',
+    note: 'Jewellery branding, shoots & online store',
+    colour: '#a8587f',
+  },
+];
+
+const PERF_EXCLUDE = new Set([
+  'devikrupa-kidswear',
+  'mandap-ethnics',
+  'pm-aura-jewels',
+  'misa-jewels',
+  'wand-fragrance',
+  'vioniq',
+  'wellscience',
+  'floson',
+  'unfold',
+  'guttoogood',
+  'dravyaveda',
+]);
+
 export function ServicePage() {
   const { id } = useParams();
   const s = SERVICES.find((x) => x.id === id);
   if (!s) return <NotFound />;
-  const rel = SERVICES.filter((x) => x.g == s.g && x.id != s.id).slice(0, 6),
-    cl = CLIENTS.filter((c) => c.sv.some((v) => v[2] == s.id)),
-    im = SI[s.id].split(' '),
-    more = (s.c ?? s.get.map((g): [string, string] => [g, ''])).slice(0, 6),
+  const rel = SERVICES.filter((x) => x.g == s.g && x.id != s.id).slice(0, 6);
+  const rawCl = CLIENTS.filter((c) => c.sv.some((v) => v[2] == s.id));
+  const cl =
+    s.id === 'performance-marketing'
+      ? rawCl.filter((c) => !c.sv.some((v) => v[2] === 'd2c-marketing') && !PERF_EXCLUDE.has(c.id))
+      : rawCl;
+  const im = SI[s.id].split(' '),
+    more = (s.c ?? s.get.map((g): [string, string] => [g, ''])).slice(0, 8),
     post = POSTS.filter((p) => p.sv?.includes(s.id)).slice(0, 3);
   const wall = [...im, ...cl.map((c) => CI[c.id][0]).filter((x) => x && !im.includes(x))].slice(0, 12);
   while (wall.length < 8) wall.push(...im.slice(0, 8 - wall.length));
@@ -115,7 +190,50 @@ export function ServicePage() {
             </SwipeRow>
           </section>
         ) : null}
-        {cl.length ? (
+        {s.id === 'd2c-marketing' ? (
+          <section className="band">
+            <Heading as="h2" className="mb" t="Where we have *done it*" />
+            <SwipeRow arrows className="row">
+              {D2C_BRANDS.map((b) => {
+                const cardContent = (
+                  <>
+                    <span className="bg-cream grid h-34 place-items-center overflow-hidden px-3">
+                      {b.logo ? (
+                        <img
+                          className="h-24 w-full scale-115 object-contain"
+                          src={`/img/lg_${b.logo}.webp`}
+                          alt={b.name}
+                          loading="lazy"
+                        />
+                      ) : (
+                        <b className="wm text-center text-lg">{b.name}</b>
+                      )}
+                    </span>
+                    <p className="text-mut px-4 py-3 text-center leading-[1.4]">{b.note}</p>
+                  </>
+                );
+                return b.id ? (
+                  <A
+                    key={b.name}
+                    className="cc w-59 overflow-hidden rounded-[20px] bg-white [box-shadow:inset_0_0_0_1px_var(--color-line)] hover:[transform:translateY(-5px)] phone:w-[60vw] phone:max-w-59"
+                    href={clientPath(b.id)}
+                    style={{ '--k': b.colour } as CSSProperties}
+                  >
+                    {cardContent}
+                  </A>
+                ) : (
+                  <div
+                    key={b.name}
+                    className="cc w-59 overflow-hidden rounded-[20px] bg-white [box-shadow:inset_0_0_0_1px_var(--color-line)] phone:w-[60vw] phone:max-w-59"
+                    style={{ '--k': b.colour } as CSSProperties}
+                  >
+                    {cardContent}
+                  </div>
+                );
+              })}
+            </SwipeRow>
+          </section>
+        ) : cl.length ? (
           <section className="band">
             <Heading as="h2" className="mb" t="Where we have *done it*" />
             <SwipeRow arrows className="row">

@@ -9,7 +9,7 @@ export function ClientFinder() {
   const [, line, clients] = CL[n];
   return (
     <section
-      className="band px-gutter m-0 [scroll-margin-top:100px] rounded-[0] bg-transparent bg-none py-[clamp(34px,3.6vw,52px)]"
+      className="band cream m-0 [scroll-margin-top:100px] rounded-[0]"
       id="open"
       aria-live="polite"
     >

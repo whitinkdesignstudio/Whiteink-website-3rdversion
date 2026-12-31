@@ -20,7 +20,26 @@ const ASK: Record<string, string> = {
   video: 'Need a reel, podcast or ad film?',
   event: 'Planning a garba, launch or stall?',
 };
-const THUMBS = new Set(['blog_perf', 'blog_d2c', 'blog_seo', 'blog_healthcare', 'blog_whap-auto']);
+const THUMBS = new Set([
+  'blog_guide',
+  'blog_app',
+  'blog_brand',
+  'blog_d2c',
+  'blog_event',
+  'blog_healthcare',
+  'blog_inf',
+  'blog_logo',
+  'blog_pack',
+  'blog_perf',
+  'blog_photo',
+  'blog_qc',
+  'blog_seo',
+  'blog_shop',
+  'blog_social',
+  'blog_video',
+  'blog_web',
+  'blog_whap-auto',
+]);
 export const askLine = (p: Post) => ASK[p.c];
 export const postImage = (p: Post) => p.im || 'b_' + p.c;
 export const postThumb = (p: Post) => {

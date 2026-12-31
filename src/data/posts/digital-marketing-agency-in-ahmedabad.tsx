@@ -4,6 +4,7 @@ import { type Post } from '../../types';
 export const post: Post = {
   id: 'digital-marketing-agency-in-ahmedabad',
   c: 'guide',
+  im: 'blog_guide',
   grp: 'Digital marketing',
   sv: ['performance-marketing', 'social-media-marketing', 'seo'],
   trend: 1,

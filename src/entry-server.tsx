@@ -4,9 +4,12 @@ import { App } from './App';
 
 export { allPaths, metaFor } from './data/meta';
 
+const base = process.env.VITE_BASE || '/';
+const prefix = base.replace(/\/$/, '');
+
 export const render = (path: string) =>
   renderToString(
-    <StaticRouter location={path}>
+    <StaticRouter basename={base} location={`${prefix}${path}`}>
       <App />
     </StaticRouter>,
   );

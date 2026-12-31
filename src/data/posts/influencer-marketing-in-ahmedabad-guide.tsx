@@ -2,7 +2,7 @@ import { DataTable } from '../../components/ArticleParts';
 import { type Post } from '../../types';
 export const post: Post = {
   id: 'influencer-marketing-in-ahmedabad-guide',
-  im: 'v_ananta2',
+  im: 'blog_inf',
   c: 'inf',
   grp: 'Digital marketing',
   sv: ['influencer-marketing'],
