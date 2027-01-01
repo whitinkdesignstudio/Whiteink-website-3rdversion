@@ -86,12 +86,12 @@ export const CL: Industry[] = [
   [
     'Healthcare and pharma',
     'Hospitals, doctors, clinics and remedy brands.',
-    'Zydus Hospitals:zydus:zydus-hospitals|Dr. Reckeweg India:reckeweg-india:dr-reckeweg-india|Hevert India:hevert:hevert-india|Dishant Ayurvedic:dishant:dishant-ayurvedic|Felke Remedies:felkeremedies:felke-remedies|Dr. Harshil Shah:Dr-Harshil-shah:dr-harshil-shah|Speciality Homeopathy:special-homeopathy:speciality-homeopathy|Womanhood Hospital:womanhood:womanhood-hospital|Setu Child Development:setucdc:setu-child-development|Happy Homeopathy:happy:happy-homeopathy|Ivotic Healthcare:ivotic:ivotic-healthcare|Nuvva Life::nuvva-life|Niddan:niddan:niddan|Thekadi Homoeopathy:thekadi:thekadi-homoeopathy',
+    'Zydus Hospitals:zydus:zydus-hospitals|Dr. Reckeweg India:reckeweg-india:dr-reckeweg-india|Hevert India:hevert:hevert-india|Dishant Ayurvedic:dishant:dishant-ayurvedic|Felke Remedies:felkeremedies:felke-remedies|Dr. Harshil Shah:Dr-Harshil-shah:dr-harshil-shah|Speciality Homeopathy:special-homeopathy:speciality-homeopathy|Womanhood Hospital:womanhood:womanhood-hospital|Setu Child Development:setucdc:setu-child-development|Happy Homeopathy:happy:happy-homeopathy|Ivotic Healthcare:ivotic:ivotic-healthcare|Nuvva Life:nuvva-life:nuvva-life|Niddan:niddan:niddan|Thekadi Homoeopathy:thekadi:thekadi-homoeopathy',
   ],
   [
     'Jewellery',
     'Fine, bridal and everyday jewellery.',
-    'House of Pushpam:pushpam:house-of-pushpam|Ananta Jewels::ananta-jewels|Sriyaa Jewels:sriyaajewel:sriyaa-jewels|PM Aura Jewels:pmaurajewels:pm-aura-jewels|MISA Jewels:misajewels:misa-jewels|Anjalee Jewels::anjalee-jewels|Mangalsutra Bangles::mangalsutra-bangles|Inayat Jewels::inayat-jewels|Vaama Jewels:vaama:vaama-jewels',
+    'House of Pushpam:pushpam:house-of-pushpam|Ananta Jewels:ananta:ananta-jewels|Sriyaa Jewels:sriyaajewel:sriyaa-jewels|PM Aura Jewels:pmaurajewels:pm-aura-jewels|MISA Jewels:misajewels:misa-jewels|Anjalee Jewels::anjalee-jewels|Mangalsutra Bangles::mangalsutra-bangles|Inayat Jewels::inayat-jewels|Vaama Jewels:vaama:vaama-jewels',
   ],
   [
     'D2C beauty and wellness',
@@ -101,9 +101,9 @@ export const CL: Industry[] = [
   [
     'Fashion and kids',
     'Clothes, uniforms and kids stores.',
-    'Devikrupa Kidswear:devikrupakidswear:devikrupa-kidswear|Mandap Ethnics:mandapethnics:mandap-ethnics|Goldden Mason::goldden-mason|Arihant Uniform::arihant-uniform|Orange Idea:orangeidea:orange-idea',
+    'Devikrupa Kidswear:devikrupakidswear:devikrupa-kidswear|Mandap Ethnics:mandapethnics:mandap-ethnics|Goldden Mason:goldden-mason:goldden-mason|Arihant Uniform:arihant-uniform:arihant-uniform|Orange Idea:orangeidea:orange-idea',
   ],
-  ['Food and gifting', 'Ready meals, flowers and cakes.', 'Unfold::unfold|Floson:floson:floson'],
+  ['Food and gifting', 'Ready meals, flowers and cakes.', 'Unfold:unfold:unfold|Floson:floson:floson'],
   [
     'Travel',
     'Tours and holidays.',
@@ -112,7 +112,7 @@ export const CL: Industry[] = [
   [
     'Events',
     'Garba nights, launches and play parks.',
-    'Genzatri:genzatri:genzatri|G Plus Events:gplusevents:g-plus-events|HCCT:hcct:hcct|Premium Mandli::premium-mandli|Astha Events:astha:astha-events|JumpX Vadodara::jumpx-vadodara',
+    'Genzatri:genzatri:genzatri|G Plus Events:gplusevents:g-plus-events|HCCT:hcct:hcct|Premium Mandli:premium-mandli:premium-mandli|Astha Events:astha:astha-events|JumpX Vadodara:jumpx-vadodara:jumpx-vadodara',
   ],
   [
     'B2B and industry',
@@ -240,7 +240,7 @@ export const TEAM: Person[] = [
   ['Sapna', 'Figma designer', 'team_sapna.jpeg', 'figma'],
   ['Rakesh', 'Graphic designer', 'team_rakesh.jpeg', 'graphic'],
   ['Kashish Jain', 'Graphic designer', 'team_kashish_jain.jpeg', 'graphic'],
-  ['Kashish Patel', 'Graphic designer', 'team_kashish_patel.jpeg', 'graphic'],
+  ['Kashish Patel', 'Graphic designer', 'team_kashish_patel.png', 'graphic'],
   ['Akhil', 'Video editor', 'team_akhil.jpeg', 'video'],
   ['Aditya', 'Video editor', '', 'video'],
   ['Aakash', 'Social media manager', 'team_aakash.jpeg', 'social'],
@@ -350,9 +350,9 @@ export const WORK: WorkGroup[] = [
       ['proj_mandap', 'Mandap Ethnics', 'Menswear, from logo to store', '', '/clients/mandap-ethnics'],
       ['proj_devikrupa', 'Devikrupa Kidswear', 'Kidswear store', '', '/clients/devikrupa-kidswear'],
       ['proj_pmaura', 'PM Aura Jewels', 'Logo and jewellery store', '', '/clients/pm-aura-jewels'],
-      ['proj_felke', 'Felke Remedies', 'Online store', '', '/clients/felke-remedies'],
+      ['Hevert Remedies Healthcare Still Life.png', 'Felke Remedies', 'Online store', '', '/clients/felke-remedies'],
       ['proj_celvion', 'Celvion', 'Brand and website for exporters', '', '/clients/celvion'],
-      ['proj_wellscience', 'WellScience', 'Wellness store', '', '/clients/wellscience'],
+      ['WellScience GutReset Supplement Bottle.png', 'WellScience', 'Wellness store', '', '/clients/wellscience'],
       ['proj_sealwell', 'Sealwell Packaging', 'A website in 96 hours', '', '/clients/sealwell-packaging'],
     ],
   ],
@@ -649,7 +649,7 @@ export const SI: Record<string, string> = {
   'online-reputation-management': 'spc_online-reputation-management_01-reputation-audit spc_online-reputation-management_02-reply-templates spc_online-reputation-management_03-review-request-system spc_online-reputation-management_04-monthly-report',
   'performance-marketing': 'perf_meta_google perf_ad_creatives perf_landing_pages perf_tracking_reports b_web a_well',
   'social-media-marketing': 'spc_social-media-marketing_01-monthly-calendar spc_social-media-marketing_02-reels spc_social-media-marketing_03-carousels spc_social-media-marketing_04-statics spc_social-media-marketing_05-captions spc_social-media-marketing_06-stories spc_social-media-marketing_07-monthly-report',
-  seo: 'seo_01_seo seo_02_aeo seo_03_geo seo_04_sxo seo_05_gmc seo_06_gbp',
+  seo: 'seo_01_seo.jpg seo_02_aeo.jpg seo_03_geo.jpg seo_04_sxo.jpg seo_05_gmc.jpg seo_06_gbp.jpg',
   'influencer-marketing': 'spc_influencer-marketing_01-creator-list-by-city-and-topic spc_influencer-marketing_02-outreach-and-terms spc_influencer-marketing_03-briefs spc_influencer-marketing_04-posting-calendar spc_influencer-marketing_05-content-rights spc_influencer-marketing_06-report',
   'd2c-marketing': 'd2c_brand_pack d2c_product_shoot d2c_shopify_store d2c_launch_ads d2c_social_media d2c_influencers',
   'healthcare-marketing': 'spc_healthcare-marketing_01-doctor-branding spc_healthcare-marketing_02-hospital-campaigns spc_healthcare-marketing_03-safe-ad-copy spc_healthcare-marketing_04-google-maps spc_healthcare-marketing_05-remedy-brands spc_healthcare-marketing_06-patient-films',

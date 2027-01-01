@@ -31,8 +31,8 @@ export function StoryAccordion() {
               href={clientPath(id)}
               className={
                 isOpen
-                  ? 'on group relative flex min-w-0 overflow-hidden rounded-[22px] border border-transparent bg-[#1b1204]'
-                  : 'group border-line bg-cream relative flex min-w-0 overflow-hidden rounded-[22px] border hover:border-[#d4c4a1]'
+                  ? 'on group bg-line relative flex min-w-0 overflow-hidden rounded-[22px] p-[1.5px] transition-shadow duration-300 hover:shadow-[0_14px_32px_-14px_rgba(184,150,46,0.55)]'
+                  : 'group bg-line relative flex min-w-0 overflow-hidden rounded-[22px] p-[1.5px] transition-shadow duration-300 hover:shadow-[0_14px_32px_-14px_rgba(184,150,46,0.55)]'
               }
               style={{ '--k': colour } as CSSProperties}
               data-cur="Open"
@@ -47,12 +47,21 @@ export function StoryAccordion() {
               }}
               onFocus={() => setOpen(i)}
             >
+              {/* Animated rotating golden border line on hover */}
+              <span
+                aria-hidden="true"
+                className="pointer-events-none absolute -inset-[60%] opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-hover:animate-[spin_2.2s_linear_infinite]"
+                style={{
+                  background:
+                    'conic-gradient(from 0deg, transparent 0deg, transparent 210deg, #b8962e 280deg, #f3da8b 325deg, #b8962e 360deg)',
+                }}
+              />
               {/* Collapsed vertical pill state (desktop only when not open) */}
               <div
                 className={
                   isOpen
                     ? 'hidden phone:hidden'
-                    : 'flex h-full w-full flex-col items-center justify-between py-5 phone:hidden'
+                    : 'bg-cream relative z-[1] flex h-full w-full flex-col items-center justify-between rounded-[20.5px] py-5 phone:hidden'
                 }
               >
                 <div className="flex flex-1 items-center justify-center overflow-hidden">
@@ -78,8 +87,8 @@ export function StoryAccordion() {
               <div
                 className={
                   isOpen
-                    ? 'relative flex h-full w-full flex-col justify-end overflow-hidden bg-[#1b1204]'
-                    : 'hidden phone:relative phone:flex phone:h-full phone:w-full phone:flex-col phone:justify-end phone:overflow-hidden phone:bg-[#1b1204]'
+                    ? 'relative z-[1] flex h-full w-full flex-col justify-end overflow-hidden rounded-[20.5px] bg-[#1b1204]'
+                    : 'hidden phone:relative phone:z-[1] phone:flex phone:h-full phone:w-full phone:flex-col phone:justify-end phone:overflow-hidden phone:rounded-[20.5px] phone:bg-[#1b1204]'
                 }
               >
                 <img

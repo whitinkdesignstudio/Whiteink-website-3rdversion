@@ -58,6 +58,7 @@ const SUB_IMAGE_OVERRIDE: Record<string, string> = {
   'Brand story': 'koris_brand_story.png',
   'Company profile': 'koris_company_profile.png',
   'Pitch deck design': 'koris_pitch_deck.png',
+  Retargeting: 'svc100_retargeting.jpg',
 };
 
 const slugify = (s: string) =>

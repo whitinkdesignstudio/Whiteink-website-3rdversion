@@ -14,40 +14,22 @@ import { Policy } from './pages/Policy';
 import { ServicePage } from './pages/ServicePage';
 import { Services } from './pages/Services';
 import { Work } from './pages/Work';
-import { useEffect, useRef, useState } from 'react';
+import { useEffect } from 'react';
 import { Route, Routes, useLocation } from 'react-router-dom';
-import { img, prefersCalm } from './lib/links';
 
 export function App() {
-  const location = useLocation();
-  const [shown, setShown] = useState(location);
-  const [ink, setInk] = useState(0);
-  const now = useRef(shown.pathname);
+  const { pathname } = useLocation();
 
-  // a gold drop covers the screen, then the next page appears
   useEffect(() => {
-    if (location.pathname === now.current) return;
-    now.current = location.pathname;
-    const swap = () => {
-      setShown(location);
-      window.scrollTo({ top: 0, behavior: 'instant' });
-    };
-    if (prefersCalm()) return swap();
-    setInk((n) => n + 1);
-    const t = setTimeout(swap, 430);
-    return () => clearTimeout(t);
-  }, [location]);
+    window.scrollTo({ top: 0, behavior: 'instant' });
+  }, [pathname]);
 
   return (
     <>
-      <div id="wipe" key={ink} className={ink ? 'go' : undefined} aria-hidden="true">
-        <i className="bg-soft absolute h-2.5 w-2.5 [transform:scale(0)] rounded-[50%]" />
-        <img className="relative w-11.5 opacity-0" src={img('i_drop')} alt="" />
-      </div>
       <Header />
       <GoldCursor />
       <main>
-        <Routes location={shown}>
+        <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/services" element={<Services />} />
           <Route path="/services/:id" element={<ServicePage />} />

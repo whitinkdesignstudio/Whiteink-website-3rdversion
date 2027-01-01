@@ -1215,6 +1215,10 @@ details + details {
   object-fit: contain;
   object-position: center;
 }
+.imc img[src*="seo_0"] {
+  object-fit: cover;
+  object-position: center;
+}
 .stp {
   display: grid;
   gap: 14px;

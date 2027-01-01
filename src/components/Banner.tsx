@@ -28,14 +28,18 @@ export function Banner({
     <section
       className={
         sectionClassName ??
-        (small
-          ? 'bn sm relative items-center overflow-hidden [background:linear-gradient(100deg,#fff_20%,var(--color-soft))]'
-          : 'bn relative items-center overflow-hidden [background:linear-gradient(100deg,#fff_20%,var(--color-soft))]')
+        (bannerImage
+          ? small
+            ? 'bn sm relative items-center overflow-hidden [background:linear-gradient(100deg,#fff_12%,#f3ede4_42%)]'
+            : 'bn relative items-center overflow-hidden [background:linear-gradient(100deg,#fff_12%,#f3ede4_42%)]'
+          : small
+            ? 'bn sm relative items-center overflow-hidden [background:linear-gradient(100deg,#fff_20%,var(--color-soft))]'
+            : 'bn relative items-center overflow-hidden [background:linear-gradient(100deg,#fff_20%,var(--color-soft))]')
       }
     >
       <div
         className={
-          bannerClassName
+          bannerImage
             ? 'phone:px-gutter relative z-[2] w-[42%] max-[1024px]:w-[48%] phone:w-auto phone:pt-0 phone:pb-4'
             : 'phone:px-gutter relative z-[2] w-[50%] phone:w-auto phone:pt-0 phone:pb-4'
         }
@@ -51,7 +55,7 @@ export function Banner({
           aria-hidden="true"
           className={
             bannerClassName ??
-            'pointer-events-none absolute inset-0 h-full w-full object-cover object-right phone:relative phone:inset-auto phone:mt-2 phone:h-48 phone:w-full phone:rounded-[16px] phone:object-[78%_center]'
+            'pointer-events-none absolute top-0 right-0 bottom-0 h-full w-[82%] max-[1024px]:w-[74%] object-contain object-right [-webkit-mask-image:linear-gradient(90deg,transparent_0%,#000_34%)] [mask-image:linear-gradient(90deg,transparent_0%,#000_34%)] phone:relative phone:inset-auto phone:mt-2 phone:h-44 phone:w-full phone:rounded-[16px] phone:object-cover phone:object-right phone:[-webkit-mask-image:none] phone:[mask-image:none]'
           }
         />
       ) : (
