@@ -41,18 +41,18 @@ const THUMBS = new Set([
   'blog_whap-auto',
 ]);
 const THUMB_OVERRIDE: Record<string, string> = {
-  blog_app: 'blog_app_thumb.jpg',
-  blog_brand: 'blog_brand_thumb.jpg',
-  blog_d2c: 'blog_d2c_thumb.jpg',
-  blog_event: 'blog_event_thumb.jpg',
-  blog_guide: 'blog_guide_thumb.jpg',
-  blog_healthcare: 'blog_healthcare_thumb.jpg',
-  blog_logo: 'blog_logo_thumb.jpg',
-  blog_perf: 'performance marketing.png',
-  blog_photo: 'blog_photo_thumb.jpg',
-  blog_shop: 'blog_shop_thumb.jpg',
-  blog_social: 'blog_social_thumb.jpg',
-  blog_video: 'blog_video_thumb.jpg',
+  blog_app: 'blog_app_thumb.webp',
+  blog_brand: 'blog_brand_thumb.webp',
+  blog_d2c: 'blog_d2c_thumb.webp',
+  blog_event: 'blog_event_thumb.webp',
+  blog_guide: 'blog_guide_thumb.webp',
+  blog_healthcare: 'blog_healthcare_thumb.webp',
+  blog_logo: 'blog_logo_thumb.webp',
+  blog_perf: 'performance marketing.webp',
+  blog_photo: 'blog_photo_thumb.webp',
+  blog_shop: 'blog_shop_thumb.webp',
+  blog_social: 'blog_social_thumb.webp',
+  blog_video: 'blog_video_thumb.webp',
 };
 
 export const askLine = (p: Post) => ASK[p.c];

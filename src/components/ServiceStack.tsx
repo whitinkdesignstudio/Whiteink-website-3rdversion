@@ -45,20 +45,20 @@ function matchServiceId(label: string, fallbackId: string): string {
 }
 
 const SUB_IMAGE_OVERRIDE: Record<string, string> = {
-  'Logo design': 'koris_logo_design.png',
-  'Logo redesign': 'koris_logo_redesign.png',
-  'Brand naming': 'koris_brand_naming.png',
-  'Tagline writing': 'koris_tagline_writing.png',
-  'Brand strategy': 'koris_brand_strategy.png',
-  'Brand book': 'koris_brand_book.png',
-  'Brand guidelines': 'koris_brand_guidelines.png',
-  Rebranding: 'koris_rebranding.png',
-  'Visiting cards': 'koris_visiting_cards.png',
-  'Letterheads and stationery': 'koris_stationery.png',
-  'Brand story': 'koris_brand_story.png',
-  'Company profile': 'koris_company_profile.png',
-  'Pitch deck design': 'koris_pitch_deck.png',
-  Retargeting: 'svc100_retargeting.jpg',
+  'Logo design': 'koris_logo_design.webp',
+  'Logo redesign': 'koris_logo_redesign.webp',
+  'Brand naming': 'koris_brand_naming.webp',
+  'Tagline writing': 'koris_tagline_writing.webp',
+  'Brand strategy': 'koris_brand_strategy.webp',
+  'Brand book': 'koris_brand_book.webp',
+  'Brand guidelines': 'koris_brand_guidelines.webp',
+  Rebranding: 'koris_rebranding.webp',
+  'Visiting cards': 'koris_visiting_cards.webp',
+  'Letterheads and stationery': 'koris_stationery.webp',
+  'Brand story': 'koris_brand_story.webp',
+  'Company profile': 'koris_company_profile.webp',
+  'Pitch deck design': 'koris_pitch_deck.webp',
+  Retargeting: 'svc100_retargeting.webp',
 };
 
 const slugify = (s: string) =>

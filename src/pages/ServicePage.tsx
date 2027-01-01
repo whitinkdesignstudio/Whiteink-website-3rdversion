@@ -129,6 +129,11 @@ export function ServicePage() {
           t={s.k.replace(/( in Ahmedabad)$/, '*$1*').replace('* ', ' *')}
           text={s.p}
           bannerImage={`banner_${s.id}.webp`}
+          bannerClassName={
+            s.id === 'seo'
+              ? 'pointer-events-none absolute top-0 right-0 bottom-0 h-full w-[92%] max-[1024px]:w-[82%] object-contain object-right [-webkit-mask-image:linear-gradient(90deg,transparent_0%,#000_32%)] [mask-image:linear-gradient(90deg,transparent_0%,#000_32%)] phone:relative phone:inset-auto phone:mt-2 phone:h-44 phone:w-full phone:rounded-[16px] phone:object-cover phone:object-right phone:[-webkit-mask-image:none] phone:[mask-image:none]'
+              : undefined
+          }
           images={wall}
         >
           {s.id === 'seo' || s.id === 'd2c-marketing' ? null : (

@@ -119,7 +119,7 @@ export function About() {
         <img
           className="h-64 w-full rounded-[18px] object-cover object-center phone:h-52"
           loading="lazy"
-          src={img('about_awards_podium.jpg')}
+          src={img('about_awards_podium.webp')}
           alt="Three White Ink awards displayed together on a podium"
         />
         <div>

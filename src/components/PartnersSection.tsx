@@ -63,7 +63,7 @@ const PARTNERS = [
     name: 'JITO Ahmedabad',
     logo: (
       <img
-        src={img('partner_jito.png')}
+        src={img('partner_jito.webp')}
         alt="JITO Ahmedabad"
         className="h-11 w-auto object-contain"
         loading="lazy"
@@ -74,7 +74,7 @@ const PARTNERS = [
     name: 'GoKwik',
     logo: (
       <img
-        src={img('partner_gokwik.png')}
+        src={img('partner_gokwik.webp')}
         alt="GoKwik"
         className="h-10 w-auto object-contain"
         loading="lazy"

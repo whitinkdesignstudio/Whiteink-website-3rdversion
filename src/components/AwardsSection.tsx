@@ -7,18 +7,18 @@ const AWARDS = [
     title: 'HCCT AGM Award',
     sub: 'Appreciation Plaque',
     desc: 'Honoured for creative excellence, brand identity and event communication.',
-    image: asset('/img/award_hcct.png'),
+    image: asset('/img/award_hcct.webp'),
   },
   {
     title: 'KLV Appreciation Trophy',
     sub: 'Gold Crystal Honour',
     desc: 'Recognised for consistent performance marketing and brand growth.',
-    image: asset('/img/award_klv.png'),
+    image: asset('/img/award_klv.webp'),
   },
   {
     title: 'Gujarati Award Plaque',
     sub: 'Community Recognition',
-    image: asset('/img/award_gujarati.png'),
+    image: asset('/img/award_gujarati.webp'),
     desc: 'Awarded for impactful storytelling and digital presence across Gujarat.',
   },
 ];

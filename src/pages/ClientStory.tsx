@@ -251,7 +251,7 @@ function Story({ c }: { c: Client }) {
               <img
                 className="nim h-44 w-full phone:h-37.5"
                 src={img(CI[nx.id][0])}
-                alt=""
+                alt={`${nx.n} case study`}
                 loading="lazy"
               />
             ) : null}

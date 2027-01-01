@@ -26,7 +26,7 @@ export function Contact() {
               <img
                 className="aspect-[auto] h-full w-full object-cover object-[top]"
                 loading="lazy"
-                src={img('contact_forum.png')}
+                src={img('contact_forum.webp')}
                 alt="Forum Shah"
               />
             </div>
@@ -34,7 +34,7 @@ export function Contact() {
               <img
                 className="aspect-[auto] h-full w-full origin-top scale-125 object-cover object-[50%_10%]"
                 loading="lazy"
-                src={img('contact_sarthak.png')}
+                src={img('contact_sarthak.webp')}
                 alt="Sarthak Shah"
               />
               <div className="flex flex-col justify-center gap-1.5 px-4 py-4 text-right">

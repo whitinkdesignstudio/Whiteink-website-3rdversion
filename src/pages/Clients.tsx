@@ -9,7 +9,7 @@ import { A, clientPath, img } from '../lib/links';
 const LOGO_SCALE: Record<string, number> = {
   'Dr-Harshil-shah': 1.23,
   airvionengineers: 1.27,
-  ananta: 0.94,
+  ananta: 1.12,
   'arihant-uniform': 0.88,
   astha: 1.26,
   bright: 1.25,

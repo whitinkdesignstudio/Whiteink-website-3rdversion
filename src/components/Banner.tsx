@@ -51,8 +51,7 @@ export function Banner({
       {bannerImage ? (
         <img
           src={img(bannerImage)}
-          alt=""
-          aria-hidden="true"
+          alt={t.replace(/\*/g, '')}
           className={
             bannerClassName ??
             'pointer-events-none absolute top-0 right-0 bottom-0 h-full w-[82%] max-[1024px]:w-[74%] object-contain object-right [-webkit-mask-image:linear-gradient(90deg,transparent_0%,#000_34%)] [mask-image:linear-gradient(90deg,transparent_0%,#000_34%)] phone:relative phone:inset-auto phone:mt-2 phone:h-44 phone:w-full phone:rounded-[16px] phone:object-cover phone:object-right phone:[-webkit-mask-image:none] phone:[mask-image:none]'
@@ -77,7 +76,7 @@ export function Banner({
                       }
                       key={i}
                       src={img(x)}
-                      alt=""
+                      alt={`${t.replace(/\*/g, '')} showcase`}
                     />
                   ))}
                 </p>

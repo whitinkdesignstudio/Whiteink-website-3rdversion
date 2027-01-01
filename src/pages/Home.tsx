@@ -126,7 +126,7 @@ export function Home() {
         >
           <img
             className="absolute top-0 right-0 h-51.5 w-[62%] rounded-[0] bg-transparent bg-none object-cover object-[50%_25%] p-0 [-webkit-mask:linear-gradient(90deg,#0000,#000_45%)] [mask:linear-gradient(90deg,#0000,#000_45%)] phone:h-46.5"
-            src={img('duo_healthcare.png')}
+            src={img('duo_healthcare.webp')}
             alt="Healthcare campaign by White Ink"
             loading="lazy"
           />
@@ -159,7 +159,7 @@ export function Home() {
         >
           <img
             className="absolute top-0 right-0 h-51.5 w-[62%] rounded-[0] bg-transparent bg-none object-cover object-[50%_25%] p-0 [-webkit-mask:linear-gradient(90deg,#0000,#000_45%)] [mask:linear-gradient(90deg,#0000,#000_45%)] phone:h-46.5"
-            src={img('duo_d2c.png')}
+            src={img('duo_d2c.webp')}
             alt="D2C brands campaign by White Ink"
             loading="lazy"
           />
