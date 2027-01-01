@@ -53,38 +53,42 @@ export function Banner({
           src={img(bannerImage)}
           alt={t.replace(/\*/g, '')}
           className={
-            bannerClassName ??
-            'pointer-events-none absolute top-0 right-0 bottom-0 h-full w-[82%] max-[1024px]:w-[74%] object-contain object-right [-webkit-mask-image:linear-gradient(90deg,transparent_0%,#000_34%)] [mask-image:linear-gradient(90deg,transparent_0%,#000_34%)] phone:relative phone:inset-auto phone:mt-2 phone:h-44 phone:w-full phone:rounded-[16px] phone:object-cover phone:object-right phone:[-webkit-mask-image:none] phone:[mask-image:none]'
+            (bannerClassName ??
+              'pointer-events-none absolute top-0 right-0 bottom-0 h-full w-[88%] max-[1024px]:w-[80%] object-contain object-right [-webkit-mask-image:linear-gradient(90deg,transparent_0%,#000_34%)] [mask-image:linear-gradient(90deg,transparent_0%,#000_34%)]') +
+            ' phone:hidden'
           }
         />
-      ) : (
-        <div
-          className="wall absolute top-0 right-0 bottom-0 flex w-[52%] [transform:rotate(4deg)_scale(1.14)] gap-3 [-webkit-mask:linear-gradient(90deg,#0000,#000_34%)] [mask:linear-gradient(90deg,#0000,#000_34%)] phone:relative phone:w-full phone:transform-none phone:gap-2 phone:overflow-hidden phone:px-2 phone:py-0 phone:[-webkit-mask:linear-gradient(#0000,#000_22%)] phone:[mask:linear-gradient(#0000,#000_22%)]"
-          aria-hidden="true"
-        >
-          {Array.from({ length: columns }, (_, c) => {
-            const mine = images.filter((_, i) => i % columns === c);
-            return (
-              <div className="flex-1 overflow-visible" key={c}>
-                <p className="grid gap-3 phone:gap-2">
-                  {[...mine, ...mine].map((x, i) => (
-                    <img
-                      className={
-                        x.startsWith('lg_')
-                          ? 'border-line aspect-square w-full rounded-[12px] border bg-white object-contain p-2.5 shadow-xs'
-                          : 'aspect-[1/1.12] w-full rounded-[14px]'
-                      }
-                      key={i}
-                      src={img(x)}
-                      alt={`${t.replace(/\*/g, '')} showcase`}
-                    />
-                  ))}
-                </p>
-              </div>
-            );
-          })}
-        </div>
-      )}
+      ) : null}
+      <div
+        className={
+          bannerImage
+            ? 'wall hidden phone:relative phone:flex phone:w-full phone:transform-none phone:gap-2 phone:overflow-hidden phone:px-2 phone:py-0 phone:[-webkit-mask:linear-gradient(#0000,#000_22%)] phone:[mask:linear-gradient(#0000,#000_22%)]'
+            : 'wall absolute top-0 right-0 bottom-0 flex w-[52%] [transform:rotate(4deg)_scale(1.14)] gap-3 [-webkit-mask:linear-gradient(90deg,#0000,#000_34%)] [mask:linear-gradient(90deg,#0000,#000_34%)] phone:relative phone:w-full phone:transform-none phone:gap-2 phone:overflow-hidden phone:px-2 phone:py-0 phone:[-webkit-mask:linear-gradient(#0000,#000_22%)] phone:[mask:linear-gradient(#0000,#000_22%)]'
+        }
+        aria-hidden="true"
+      >
+        {Array.from({ length: columns }, (_, c) => {
+          const mine = images.filter((_, i) => i % columns === c);
+          return (
+            <div className="flex-1 overflow-visible" key={c}>
+              <p className="grid gap-3 phone:gap-2">
+                {[...mine, ...mine].map((x, i) => (
+                  <img
+                    className={
+                      x.startsWith('lg_')
+                        ? 'border-line aspect-square w-full rounded-[12px] border bg-white object-contain p-2.5 shadow-xs'
+                        : 'aspect-[1/1.12] w-full rounded-[14px]'
+                    }
+                    key={i}
+                    src={img(x)}
+                    alt={`${t.replace(/\*/g, '')} showcase`}
+                  />
+                ))}
+              </p>
+            </div>
+          );
+        })}
+      </div>
     </section>
   );
 }
