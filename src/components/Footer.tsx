@@ -64,25 +64,13 @@ export function Footer() {
               <A href="/services">All services</A>
             </li>
             <li>
-              <A href="/services/performance-marketing">Performance marketing</A>
+              <A href="/services/performance-marketing">Performance</A>
             </li>
             <li>
-              <A href="/services/d2c-marketing">D2C marketing</A>
-            </li>
-            <li>
-              <A href="/services/healthcare-marketing">Healthcare marketing</A>
-            </li>
-            <li>
-              <A href="/services/website-design">Website design</A>
-            </li>
-            <li>
-              <A href="/services/logo-design">Logo design</A>
+              <A href="/services/d2c-marketing">D2C</A>
             </li>
             <li>
               <A href="/services/seo">SEO</A>
-            </li>
-            <li>
-              <A href="/services/packaging-design">Packaging design</A>
             </li>
           </ul>
         </div>

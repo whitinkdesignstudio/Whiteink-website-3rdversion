@@ -131,7 +131,7 @@ export function ServicePage() {
           bannerImage={`banner_${s.id}.webp`}
           bannerClassName={
             s.id === 'seo'
-              ? 'pointer-events-none absolute top-0 right-0 bottom-0 h-full w-[96%] max-[1024px]:w-[86%] object-contain object-right [-webkit-mask-image:linear-gradient(90deg,transparent_0%,#000_32%)] [mask-image:linear-gradient(90deg,transparent_0%,#000_32%)]'
+              ? 'pointer-events-none absolute top-0 right-0 bottom-0 h-full w-full max-[1024px]:w-[92%] origin-right scale-[1.06] object-contain object-right [-webkit-mask-image:linear-gradient(90deg,transparent_0%,#000_32%)] [mask-image:linear-gradient(90deg,transparent_0%,#000_32%)]'
               : undefined
           }
           images={wall}

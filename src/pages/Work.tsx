@@ -30,6 +30,7 @@ export function Work() {
         t="Our work, *drop by drop*"
         text="Websites, brands, packs, shoots, reels and client reviews from one table in Mithakhali."
         bannerImage="banner_work.webp"
+        bannerClassName="pointer-events-none absolute top-0 right-0 bottom-0 h-full w-full max-[1024px]:w-[92%] origin-right scale-[1.06] object-contain object-right [-webkit-mask-image:linear-gradient(90deg,transparent_0%,#000_32%)] [mask-image:linear-gradient(90deg,transparent_0%,#000_32%)]"
         images={[
           'c_pmaura4',
           'c_vioniq1',
